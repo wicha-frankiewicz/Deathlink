@@ -1,0 +1,98 @@
+get_player_inputs();
+
+//deal with x movement
+
+x_dir = rightKey - leftKey;
+
+x_vel += x_dir*x_accel;
+
+x_vel = clamp(x_vel, -x_top_spd, x_top_spd);
+
+if x_dir == 0 {
+	x_vel -= x_vel/4;
+}
+
+
+//check wall collision in the x direction
+if place_meeting(x + x_vel, y, oWall) {
+	var subpixel = 0.05;
+	var moving_dir = clamp(x_vel, -1, 1);
+	while !place_meeting(x + subpixel*moving_dir, y, oWall) {
+		x += subpixel*moving_dir;
+	}
+	x_vel = 0;
+}
+
+//aply changes to x pos
+x += x_vel;
+
+
+
+//deal with y movement
+
+//jump buffering
+if jumpKeyPressed && !on_ground {
+	jump_buffer_time = jump_buffer_frames;
+}
+if !jumpKey {
+	jump_buffer_time = 0;
+}
+if jump_buffer_time > 0 {
+	jump_buffer_time--;
+}
+
+//deal with jumps
+if ((on_ground || coyote_jump_time > 0) && jumpKeyPressed) || (on_ground && jumpKey && jump_buffer_time > 0){
+	jump_hold_time = jump_hold_frames;
+	y_vel = jump_vel; //jump_vel is a negative value
+	coyote_hang_time = 0;
+	coyote_jump_time = 0;
+	on_ground = false;
+}
+if jump_hold_time > 0 {
+	jump_hold_time--;
+}
+if !jumpKey {
+	jump_hold_time = 0;
+}
+
+//falling, and falling off platforms
+if (on_ground) {
+	y_vel = 0;
+	coyote_hang_time = coyote_hang_frames;
+	coyote_jump_time = coyote_jump_frames;
+}
+else if jump_hold_time <= 0 && !on_ground {
+	if coyote_hang_time > 0 {
+		coyote_hang_time--;
+	}
+	else {
+		y_vel += y_gravity;
+	}
+	if coyote_jump_time > 0 {coyote_jump_time--;};
+	
+	y_vel = clamp(y_vel, jump_vel, terminal_velocity);
+}
+if on_ground && !place_meeting(x, y+1, oWall) {
+	on_ground = false;
+}
+
+
+
+//deal with collisions in the y direction
+if place_meeting(x, y + y_vel, oWall) {
+	var subpixel = 0.25;
+	var moving_dir = clamp(y_vel, -1, 1);
+	while !place_meeting(x, y + subpixel*moving_dir, oWall) {
+		y += subpixel*moving_dir;
+	}
+	//if the collision is with ground
+	if place_meeting(x, y+1, oWall) {
+	on_ground = true;
+	}
+	y_vel = 0;
+}
+
+//apply changes to y pos
+y += y_vel;
+

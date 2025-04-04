@@ -8,8 +8,8 @@
   "name":"oInit",
   "overriddenProperties":[],
   "parent":{
-    "name":"Titlescreen obj",
-    "path":"folders/Objects/Titlescreen obj.yy",
+    "name":"Global Objects",
+    "path":"folders/Objects/Global Objects.yy",
   },
   "parentObjectId":null,
   "persistent":true,

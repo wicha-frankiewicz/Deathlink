@@ -4,7 +4,7 @@ x_dir = 0;
 x_top_spd = 6;
 
 y_vel = 0;
-terminal_velocity = 5;
+terminal_velocity = 8;
 y_gravity = 1;
 
 jump_vel = -10;

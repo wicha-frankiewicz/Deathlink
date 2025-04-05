@@ -28,7 +28,7 @@ if(spaceKeyPressed) {
 			switch(pos) {
 				//"new game" selected
 				case 0:
-					room_goto(rAct_1_1a);
+					room_goto(rAct_1_room_1a);
 					break;
 				//"settings" selected
 				case 1:

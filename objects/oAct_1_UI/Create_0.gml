@@ -10,7 +10,7 @@ level_type = 0;
 level_text[0, 0] = "Welcome!";
 level_text[0, 1] = "The spike is your friend!";
 level_text[0, 2] = "Haha, just kidding...";
-
+level_text[0, 3] = "Touch the saws for a special ability!";
 for (var i = 0; i < 10; i++)
 {
 	level_text[1, i] = "DIE";

@@ -1,0 +1,6 @@
+frame = -70;
+
+move_type = 2;
+sin_amplitude = 64;
+sin_period_frames = 120;
+sin_dir = -1;

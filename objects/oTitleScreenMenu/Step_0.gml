@@ -32,6 +32,8 @@ if(spaceKeyPressed) {
 					break;
 				//"settings" selected
 				case 1:
+				instance_create_depth(0, 0, -100, oAct_1_UI);
+				room_goto(rAct_1_room_4a);
 					break;
 				//"achievements" selected
 				case 2:

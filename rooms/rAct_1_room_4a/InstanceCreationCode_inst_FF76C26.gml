@@ -1,7 +1,6 @@
-move_type = 3;
+move_type = 4;
 
-x_sin_dir = -1;
-x_sin_amplitude = 64;
-y_sin_amplitude = 64;
-x_sin_period_frames = 120;
-y_sin_period_frames = 120;
+circle_dir = -1;
+x_radius = 32;
+y_radius = 64;
+period_frames = 120;

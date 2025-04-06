@@ -76,7 +76,9 @@ if on_ground && place_meeting(x, y+30, oWall) {
 	{
 		y -= subpixel;
 	}
-	x += collision_obj.x_vel;
+	if collision_obj.x_stick == true {
+		x += collision_obj.x_vel;
+	}
 	
 }
 

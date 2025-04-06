@@ -44,4 +44,4 @@ switch (move_type) {
 		}
 		frame++;
 	}
-}
+ }

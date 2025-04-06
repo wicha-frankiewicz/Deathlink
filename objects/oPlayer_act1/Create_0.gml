@@ -25,6 +25,9 @@ jump_hold_time = 0;
 
 collision_obj = noone;
 
+spawn_x = x;
+spawn_y = y;
+
 
 //set alasing to 2x
 display_reset(2, false);

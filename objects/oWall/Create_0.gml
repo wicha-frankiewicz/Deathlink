@@ -17,3 +17,12 @@ move_type = 0;	//static by default
 sin_amplitude = 0;
 sin_period_frames = 0;
 sin_dir = 1;
+
+//for move type 3 (sin movement in x and y direction)
+
+x_sin_amplitude = 0;
+y_sin_amplitude = 0;
+x_sin_period_frames = 0;
+y_sin_period_frames = 0;
+x_sin_dir = 1;
+y_sin_dir = 1;

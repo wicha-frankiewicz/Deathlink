@@ -1,3 +1,6 @@
+//TODO: add collision handling for moving platforms
+
+
 get_player_inputs();
 
 //deal with x movement
@@ -95,4 +98,5 @@ if place_meeting(x, y + y_vel, oWall) {
 
 //apply changes to y pos
 y += y_vel;
+
 

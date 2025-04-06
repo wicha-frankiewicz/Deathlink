@@ -23,5 +23,8 @@ jump_buffer_time = 0;
 jump_hold_frames = 10;
 jump_hold_time = 0;
 
+collision_obj = noone;
+
+
 //set alasing to 2x
 display_reset(2, false);

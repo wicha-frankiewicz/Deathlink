@@ -65,19 +65,25 @@ if collision_obj != noone {
 
 //snap to top of platform if standing on a moving platform
 //and move with the platform
-if on_ground && place_meeting(x, y+30, oWall) {
-	collision_obj = instance_place(x, y+30, oWall);
+if on_ground && place_meeting(x, y+16, oWall) {
+	collision_obj = instance_place(x, y+16, oWall);
 	//snapping to platform
-	var subpixel = 0.25;
-	while !place_meeting(x, y, oWall) {
-		y += subpixel;
+	if abs(collision_obj.y_vel) < 16 {
+		var subpixel = 0.25;
+		while !place_meeting(x, y, oWall) {
+			y += subpixel;
+		}
+		while place_meeting(x, y, oWall)
+		{
+			y -= subpixel;
+		}
+		y_vel = 0;
+		if collision_obj.x_stick == true {
+			x += collision_obj.x_vel;
+		}
 	}
-	while place_meeting(x, y, oWall)
-	{
-		y -= subpixel;
-	}
-	if collision_obj.x_stick == true {
-		x += collision_obj.x_vel;
+	else if collision_obj.y_vel <= -16 {	//if the platform is moving up very fast, we want it to launch the player
+		y_vel = collision_obj.y_vel;
 	}
 	
 }

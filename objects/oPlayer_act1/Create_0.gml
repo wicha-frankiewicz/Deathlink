@@ -5,6 +5,7 @@ x_top_spd = 6;
 
 y_vel = 0;
 terminal_velocity = 8;
+max_up_vel = -40;
 y_gravity = 1;
 
 jump_vel = -10;
@@ -27,6 +28,8 @@ collision_obj = noone;
 
 spawn_x = x;
 spawn_y = y;
+
+inverted_controls = false;
 
 
 //set alasing to 2x

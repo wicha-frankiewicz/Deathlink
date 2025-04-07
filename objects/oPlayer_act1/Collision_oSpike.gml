@@ -1,9 +1,21 @@
-if oAct_1_UI.level_type == 0 {
-	oAct_1_UI.level_type = 1;
-	oAct_1_UI.level = 1;
-	room_goto(rAct_1_room_1b);
+collision_obj = instance_place(x, y, oSpike);
+if !collision_obj.create_ghost {
+	if oAct_1_UI.level_type == 0 {
+		oAct_1_UI.level_type = 1;
+		oAct_1_UI.level = 1;
+		room_goto(rAct_1_room_1b);
+	}
+	else {
+		oAct_1_UI.level++;
+		room_goto_next();
+	}
 }
 else {
-	oAct_1_UI.level++;
-	room_goto_next();
+	instance_create_depth(x, y, -1, oGhostWall);
+	if collision_obj.ghost_object {
+		instance_destroy(collision_obj);
+	}
+
+	x = spawn_x;
+	y = spawn_y;
 }

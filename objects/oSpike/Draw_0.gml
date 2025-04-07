@@ -1,5 +1,4 @@
 
-
 switch(orientation) {
 	case 90:
 		draw_triangle_color(x, y, x, y-32, x+32, y-16, col, col, col, false);

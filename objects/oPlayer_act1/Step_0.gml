@@ -5,7 +5,12 @@ get_player_inputs();
 
 //deal with x movement
 
-x_dir = rightKey - leftKey;
+if !inverted_controls {
+	x_dir = rightKey - leftKey;
+}
+else {
+	x_dir = leftKey - rightKey;
+}
 
 x_vel += x_dir*x_accel;
 
@@ -61,7 +66,10 @@ if !jumpKey {
 
 //falling, and falling off platforms
 if (on_ground) {
-	y_vel = 0;
+	//if y_vel is very high (negative) we are probably being launched by a platform
+	if y_vel > -16 {
+		y_vel = 0;
+	}
 	coyote_hang_time = coyote_hang_frames;
 	coyote_jump_time = coyote_jump_frames;
 }
@@ -74,7 +82,7 @@ else if jump_hold_time <= 0 && !on_ground {
 	}
 	if coyote_jump_time > 0 {coyote_jump_time--;};
 	
-	y_vel = clamp(y_vel, jump_vel, terminal_velocity);
+	y_vel = clamp(y_vel, max_up_vel, terminal_velocity);
 }
 if on_ground && !place_meeting(x, y+1, oWall) {
 	on_ground = false;
@@ -93,7 +101,10 @@ if place_meeting(x, y + y_vel, oWall) {
 	if place_meeting(x, y+1, oWall) {
 	on_ground = true;
 	}
-	y_vel = 0;
+	//if y_vel is very high we are probably being launched by a platform
+	if y_vel > -16 { 
+		y_vel = 0;
+	}
 }
 
 //apply changes to y pos

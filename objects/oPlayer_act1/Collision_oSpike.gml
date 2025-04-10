@@ -1,3 +1,4 @@
+
 collision_obj = instance_place(x, y, oSpike);
 if collision_obj.object_index == oLaser {
 	collision_obj.x = collision_obj.x_temp;
@@ -10,8 +11,14 @@ if !collision_obj.create_ghost {
 		room_goto(rAct_1_room_1b);
 	}
 	else {
-		oAct_1_UI.level++;
-		room_goto_next();
+		if room == rAct_1_room_6b {
+			instance_destroy(oAct_1_UI);
+			room_goto(rTitlescreen);
+		}
+		else {
+			oAct_1_UI.level++;
+			room_goto_next();
+		}
 	}
 }
 else {
@@ -22,4 +29,5 @@ else {
 
 	x = spawn_x;
 	y = spawn_y;
+	pos_array = array_create(16, [x, y]);
 }

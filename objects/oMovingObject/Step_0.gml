@@ -83,9 +83,11 @@ switch (move_type) {
  
  frame++;
  
+ /*
  if x_vel != 0 {
 	show_debug_message("x vel = " + string(x_vel));
  }
  if y_vel != 0 {
 	show_debug_message("y vel = " + string(y_vel));
  }
+ */

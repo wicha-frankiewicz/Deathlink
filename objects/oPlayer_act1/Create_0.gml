@@ -33,6 +33,12 @@ inverted_controls = false;
 
 collision_with_laser = false;
 
+//for drawing the player in the suicide levels
+hue = 0;
+frames = 0;
+ghost_alpha = 0.3;
+pos_array = array_create(16, [x, y]);
+
 
 //set alasing to 2x
 display_reset(2, false);

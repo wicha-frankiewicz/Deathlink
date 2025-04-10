@@ -31,6 +31,8 @@ spawn_y = y;
 
 inverted_controls = false;
 
+collision_with_laser = false;
+
 
 //set alasing to 2x
 display_reset(2, false);

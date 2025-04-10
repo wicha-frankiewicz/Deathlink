@@ -1,4 +1,8 @@
 collision_obj = instance_place(x, y, oSpike);
+if collision_obj.object_index == oLaser {
+	collision_obj.x = collision_obj.x_temp;
+	collision_obj.y = collision_obj.y_temp;
+}
 if !collision_obj.create_ghost {
 	if oAct_1_UI.level_type == 0 {
 		oAct_1_UI.level_type = 1;

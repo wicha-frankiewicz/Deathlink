@@ -1,0 +1,8 @@
+x_dir = 0;
+y_dir = 0;
+
+x_vel = 0;
+y_vel = 0;
+
+move_spd = 5;
+move_factor = 1;

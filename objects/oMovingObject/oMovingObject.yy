@@ -10,7 +10,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Templates",
-    "path":"folders/Objects/Act I Objects/Templates.yy",
+    "path":"folders/Objects/Global Objects/Templates.yy",
   },
   "parentObjectId":null,
   "persistent":false,

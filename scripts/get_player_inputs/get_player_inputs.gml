@@ -7,4 +7,10 @@ function get_player_inputs(){
 	//jump inputs
 	jumpKey = clamp(keyboard_check(vk_up) + keyboard_check(ord("W")), 0, 1);
 	jumpKeyPressed = clamp(keyboard_check_pressed(vk_up) + keyboard_check_pressed(ord("W")), 0, 1);
+	
+	upKey = jumpKey; //just so we can use "upKey" in our code as well
+	
+	//For act II specifically
+	spaceKeyPressed = keyboard_check_pressed(vk_space); //npc interactions
+	shiftKeyPressed = keyboard_check(vk_shift); //sprintings
 }

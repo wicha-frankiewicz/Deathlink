@@ -1,5 +1,5 @@
 //deal with collisions with moving platforms
-collision_obj = instance_place(x, y, oWall);
+collision_obj = instance_place(x, y, oWall_act1);
 if collision_obj != noone {
 	var subpixel = 0.25;
 	//moving in x and y direction
@@ -16,19 +16,19 @@ if collision_obj != noone {
 			x_pos_right += subpixel;
 			y_pos_up -= subpixel;
 			y_pos_down += subpixel;
-			if !place_meeting(x_pos_left, y, oWall) {
+			if !place_meeting(x_pos_left, y, oWall_act1) {
 				x = x_pos_left;
 				break;
 			}
-			if !place_meeting(x_pos_right, y, oWall) {
+			if !place_meeting(x_pos_right, y, oWall_act1) {
 				x = x_pos_right;
 				break;
 			}
-			if !place_meeting(x, y_pos_up, oWall) {
+			if !place_meeting(x, y_pos_up, oWall_act1) {
 				y = y_pos_up;
 				break;
 			}
-			if !place_meeting(x, y_pos_down, oWall) {
+			if !place_meeting(x, y_pos_down, oWall_act1) {
 				y = y_pos_down;
 				break;
 			}
@@ -65,15 +65,15 @@ if collision_obj != noone {
 
 //snap to top of platform if standing on a moving platform
 //and move with the platform
-if on_ground && place_meeting(x, y+16, oWall) {
-	collision_obj = instance_place(x, y+16, oWall);
+if on_ground && place_meeting(x, y+16, oWall_act1) {
+	collision_obj = instance_place(x, y+16, oWall_act1);
 	//snapping to platform
 	if abs(collision_obj.y_vel) < 16 {
 		var subpixel = 0.25;
-		while !place_meeting(x, y, oWall) {
+		while !place_meeting(x, y, oWall_act1) {
 			y += subpixel;
 		}
-		while place_meeting(x, y, oWall)
+		while place_meeting(x, y, oWall_act1)
 		{
 			y -= subpixel;
 		}

@@ -9,44 +9,44 @@ y_end = y;
 
 switch (point_dir) {
 	case "L":
-		while (!place_meeting(x_end, y_end, oWall) && abs(x-x_end) < 2000) {
+		while (!place_meeting(x_end, y_end, oWall_act1) && abs(x-x_end) < 2000) {
 			x_end -= 8;
 			
 		}
-		while (place_meeting(x_end, y_end, oWall) && abs(x-x_end) < 1998) {
+		while (place_meeting(x_end, y_end, oWall_act1) && abs(x-x_end) < 1998) {
 			x_end += 1;
 		}
 		y_start = y-3;
 		y_end = y+3;
 		break;
 	case "R":
-		while (!place_meeting(x_end, y_end, oWall) && abs(x-x_end) < 2000) {
+		while (!place_meeting(x_end, y_end, oWall_act1) && abs(x-x_end) < 2000) {
 			x_end += 8;
 			
 		}
-		while (place_meeting(x_end, y_end, oWall) && abs(x-x_end) < 1998) {
+		while (place_meeting(x_end, y_end, oWall_act1) && abs(x-x_end) < 1998) {
 			x_end -= 1;
 		}
 		y_start = y-3;
 		y_end = y+3;
 		break;
 	case "U":
-		while (!place_meeting(x_end, y_end, oWall) && abs(y-y_end) < 2000) {
+		while (!place_meeting(x_end, y_end, oWall_act1) && abs(y-y_end) < 2000) {
 			y_end -= 8;
 			
 		}
-		while (place_meeting(x_end, y_end, oWall) && abs(y-y_end) < 1998) {
+		while (place_meeting(x_end, y_end, oWall_act1) && abs(y-y_end) < 1998) {
 			y_end += 1;
 		}
 		x_start = x-3;
 		x_end = x+3;
 		break;
 	case "D":
-		while (!place_meeting(x_end, y_end, oWall) && abs(y-y_end) < 2000) {
+		while (!place_meeting(x_end, y_end, oWall_act1) && abs(y-y_end) < 2000) {
 			y_end += 8;
 			
 		}
-		while (place_meeting(x_end, y_end, oWall) && abs(y-y_end) < 1998) {
+		while (place_meeting(x_end, y_end, oWall_act1) && abs(y-y_end) < 1998) {
 			y_end -= 1;
 		}
 		x_start = x-3;

@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sWallCompleteLevel",
-    "path":"sprites/sWallCompleteLevel/sWallCompleteLevel.yy",
+    "name":"sWallLevelTransition",
+    "path":"sprites/sWallLevelTransition/sWallLevelTransition.yy",
   },
   "spriteMaskId":null,
   "visible":true,

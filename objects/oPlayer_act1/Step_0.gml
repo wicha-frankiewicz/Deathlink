@@ -22,10 +22,10 @@ if x_dir == 0 {
 
 
 //check wall collision in the x direction
-if place_meeting(x + x_vel, y, oWall) {
+if place_meeting(x + x_vel, y, oWall_act1) {
 	var subpixel = 0.05;
 	var moving_dir = clamp(x_vel, -1, 1);
-	while !place_meeting(x + subpixel*moving_dir, y, oWall) {
+	while !place_meeting(x + subpixel*moving_dir, y, oWall_act1) {
 		x += subpixel*moving_dir;
 	}
 	x_vel = 0;
@@ -84,21 +84,21 @@ else if jump_hold_time <= 0 && !on_ground {
 	
 	y_vel = clamp(y_vel, max_up_vel, terminal_velocity);
 }
-if on_ground && !place_meeting(x, y+1, oWall) {
+if on_ground && !place_meeting(x, y+1, oWall_act1) {
 	on_ground = false;
 }
 
 
 
 //deal with collisions in the y direction
-if place_meeting(x, y + y_vel, oWall) {
+if place_meeting(x, y + y_vel, oWall_act1) {
 	var subpixel = 0.25;
 	var moving_dir = clamp(y_vel, -1, 1);
-	while !place_meeting(x, y + subpixel*moving_dir, oWall) {
+	while !place_meeting(x, y + subpixel*moving_dir, oWall_act1) {
 		y += subpixel*moving_dir;
 	}
 	//if the collision is with ground
-	if place_meeting(x, y+1, oWall) {
+	if place_meeting(x, y+1, oWall_act1) {
 	on_ground = true;
 	}
 	//if y_vel is very high we are probably being launched by a platform

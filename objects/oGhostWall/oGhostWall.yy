@@ -14,8 +14,8 @@
     "path":"folders/Objects/Act I Objects/Walls.yy",
   },
   "parentObjectId":{
-    "name":"oWall",
-    "path":"objects/oWall/oWall.yy",
+    "name":"oWall_act1",
+    "path":"objects/oWall_act1/oWall_act1.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,
@@ -35,8 +35,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sPlayer_act1",
-    "path":"sprites/sPlayer_act1/sPlayer_act1.yy",
+    "name":"sPlayer",
+    "path":"sprites/sPlayer/sPlayer.yy",
   },
   "spriteMaskId":null,
   "visible":true,

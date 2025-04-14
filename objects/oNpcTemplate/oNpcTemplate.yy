@@ -1,20 +1,15 @@
 {
   "$GMObject":"",
-  "%Name":"oWall",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "%Name":"oNpcTemplate",
+  "eventList":[],
   "managed":true,
-  "name":"oWall",
+  "name":"oNpcTemplate",
   "overriddenProperties":[],
   "parent":{
-    "name":"Walls",
-    "path":"folders/Objects/Act I Objects/Walls.yy",
+    "name":"Npc's",
+    "path":"folders/Objects/Act II Objects/Npc's.yy",
   },
-  "parentObjectId":{
-    "name":"oMovingObject",
-    "path":"objects/oMovingObject/oMovingObject.yy",
-  },
+  "parentObjectId":null,
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -32,10 +27,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"sWall",
-    "path":"sprites/sWall/sWall.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }

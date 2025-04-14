@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"get_player_inputs",
   "parent":{
-    "name":"Act I Scripts",
-    "path":"folders/Scripts/Act I Scripts.yy",
+    "name":"Global Scripts",
+    "path":"folders/Scripts/Global Scripts.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

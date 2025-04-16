@@ -16,7 +16,6 @@ else if pos < -1 {
 r_intensity = 65*sin(oGameTitle.frames/4)*sin(oGameTitle.frames/4) + 190;
 
 highlight = make_color_rgb(r_intensity, 255, 0);
-highlight = make_color_rgb(r_intensity, 255, 0);
 
 //select options
 

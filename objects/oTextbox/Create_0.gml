@@ -8,12 +8,21 @@ line_width = textbox_width - border*2;
 
 page = 0;
 page_count = 0;
-text[0] = "...";
-text[1] = "I've been really struggling lately";
-text[2] = "I'm not sure what the point in trying is anymore";
-text[3] = "mmmmmmmmmm mmmmmmmmmmm mmmmmmmmmmm mmmmmmmmmm mmmmmmmmmmmmmm mmmmmmmmm mmmmmm";
+text[0] = "";
 text_length = string_length(text[0]);
 draw_char = 0;
 text_speed = 1;
 
+//options
+option[0] = "";
+option_link_id[0] = -1;
+option_pos = 0
+option_count = 0;
+
 setup = false;
+
+col = c_white;
+r_intensity = 0;
+highlight = make_color_rgb(r_intensity, 255, 0);
+
+frame = 0;

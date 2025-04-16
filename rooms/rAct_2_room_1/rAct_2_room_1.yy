@@ -11,7 +11,6 @@
     {"name":"inst_3E3034F","path":"rooms/rAct_2_room_1/rAct_2_room_1.yy",},
     {"name":"inst_6BA27B52","path":"rooms/rAct_2_room_1/rAct_2_room_1.yy",},
     {"name":"inst_411F2DEA","path":"rooms/rAct_2_room_1/rAct_2_room_1.yy",},
-    {"name":"inst_C9B8D5F","path":"rooms/rAct_2_room_1/rAct_2_room_1.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -21,7 +20,6 @@
         {"$GMRInstance":"v1","%Name":"inst_3E3034F","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3E3034F","objectId":{"name":"oWall_act2","path":"objects/oWall_act2/oWall_act2.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":17.0,"scaleY":23.0,"x":0.0,"y":0.0,},
         {"$GMRInstance":"v1","%Name":"inst_6BA27B52","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6BA27B52","objectId":{"name":"oWall_act2","path":"objects/oWall_act2/oWall_act2.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":17.0,"scaleY":23.0,"x":736.0,"y":0.0,},
         {"$GMRInstance":"v1","%Name":"inst_411F2DEA","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_411F2DEA","objectId":{"name":"oWall_act2","path":"objects/oWall_act2/oWall_act2.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":6.0,"scaleY":3.0,"x":544.0,"y":640.0,},
-        {"$GMRInstance":"v1","%Name":"inst_C9B8D5F","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_C9B8D5F","objectId":{"name":"oTextbox","path":"objects/oTextbox/oTextbox.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":544.0,"y":480.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4288256409,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],

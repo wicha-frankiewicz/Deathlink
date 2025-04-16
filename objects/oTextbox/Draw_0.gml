@@ -1,5 +1,5 @@
-var textbox_x = camera_get_view_x(view_camera[0]) + textbox_width/2;
-var textbox_y = camera_get_view_y(view_camera[0]);
+var textbox_x = camera_get_view_width(view_camera[0])/4.6;
+var textbox_y = camera_get_view_height(view_camera[0])/1.6;
 
 get_player_inputs();
 
@@ -46,8 +46,8 @@ if spaceKeyPressed {
 }
 
 //draw the text box
-draw_sprite_ext(sTextbox, image_index, textbox_x + text_x_offset[page], textbox_y, 1, 1, 0, c_white, 1);
+draw_sprite_ext(sTextbox, image_index, textbox_x, textbox_y, textbox_scale, textbox_scale, 0, c_white, 1);
 
 //draw the text
 var drawtext = string_copy(text[page], 1, draw_char);
-draw_text_ext(textbox_x + text_x_offset[page] + border, textbox_y + border, drawtext, line_seperation, line_width);
+draw_text_ext(textbox_x + border, textbox_y + border, drawtext, line_seperation, line_width);

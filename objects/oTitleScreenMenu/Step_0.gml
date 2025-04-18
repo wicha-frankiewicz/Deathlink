@@ -7,7 +7,7 @@ pos += downKeyPressed - upKeyPressed;
 if pos >= array_length(option[menu_level]) {
 	pos = 0;
 }
-else if pos < -1 {
+else if pos < 0 {
 	pos = array_length(option[menu_level]) - 1;
 }
 

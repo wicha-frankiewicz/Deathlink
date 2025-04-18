@@ -77,12 +77,45 @@ if !setup {
 		}
 	}
 	
+	
 }
 
 //typing the text
-if draw_char < text_length[page] {
-	draw_char += text_speed;
-	draw_char = clamp(draw_char, 0, text_length[page]);
+if text_pause_timer <= 0 {
+	if draw_char < text_length[page] {
+		draw_char += text_speed;
+		draw_char = clamp(draw_char, 0, text_length[page]);
+		var _char_check = string_char_at(text[page], draw_char);
+		if _char_check == "." {
+			text_pause_timer = text_pause_frames;
+		}
+		else {
+			//typing sound
+			if sound_delay_timer <= 0 {
+				sound_delay_timer = sound_delay_frames;	
+				audio_sound_pitch(snd[page], random_range(0.8, 1.2));
+				
+				switch(irandom_range(1, 3)) {
+					case 1:
+						audio_play_sound(sndDialogue_1, 1, false);
+						break;
+					case 2:
+						audio_play_sound(sndDialogue_2, 1, false);
+						break;
+					case 3:
+						audio_play_sound(sndDialogue_3, 1, false);
+						break;
+				}
+				
+			}
+			else {
+				sound_delay_timer--;	
+			}
+		}
+	}
+}
+else {
+	text_pause_timer--;
 }
 
 //go to next page

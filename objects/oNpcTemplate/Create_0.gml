@@ -1,0 +1,1 @@
+frame_delay = false; //to prevent creating new dialogue right after finishing dialogue

@@ -13,7 +13,7 @@ text_length[0] = string_length(text[0]);
 
 char[0, 0] = "";
 char_x[0, 0] = "";
-char_y[9, 0] = ""
+char_y[0, 0] = "";
 
 draw_char = 0;
 text_speed = 1;
@@ -35,3 +35,11 @@ frame = 0;
 //effects
 scr_set_defaults_for_text();
 last_free_space = 0;
+
+//sound
+sound_delay_frames = 4;
+sound_delay_timer = 0;
+
+//pause timer
+text_pause_timer = 0;
+text_pause_frames = 15;

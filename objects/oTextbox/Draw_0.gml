@@ -170,8 +170,23 @@ if draw_char == text_length[page] && page == page_count - 1 {
 			
 		}
 		
+		//shaky text
+		var _shake_x = 0;
+		var _shake_y = 0;
+		if op_shake_intensity[op] != 0 {
+			op_shake_timer[op]--;
+			if op_shake_timer[op] <= 0 {
+				op_shake_timer[op] = irandom_range(1, 2);
+				op_shake_dir[op] = irandom(360);
+			
+			}
+			_shake_x = lengthdir_x(op_shake_intensity[op], op_shake_dir[op]);
+			_shake_y = lengthdir_y(op_shake_intensity[op], op_shake_dir[op]);
+		}
+		
 		//the option text
-		draw_text(textbox_x + 40 + _op_board, textbox_y - _op_space*option_count + _op_space*op + 4, option[op]);
+		draw_text_color(textbox_x + 40 + _op_board + _shake_x, textbox_y - _op_space*option_count + _op_space*op + 4 + _shake_y, option[op], op_col[op], op_col[op], op_col[op], op_col[op], 1);
+		draw_text_color(textbox_x + 40 + _op_board - _shake_x*3, textbox_y - _op_space*option_count + _op_space*op + 4 - _shake_y*3, option[op], op_col[op], op_col[op], op_col[op], op_col[op], 0.5);
 	}
 }
 

@@ -90,6 +90,7 @@
     {"id":{"name":"get_player_inputs","path":"scripts/get_player_inputs/get_player_inputs.yy",},},
     {"id":{"name":"scr_game_text","path":"scripts/scr_game_text/scr_game_text.yy",},},
     {"id":{"name":"scr_option_colour","path":"scripts/scr_option_colour/scr_option_colour.yy",},},
+    {"id":{"name":"scr_option_shake","path":"scripts/scr_option_shake/scr_option_shake.yy",},},
     {"id":{"name":"scr_option","path":"scripts/scr_option/scr_option.yy",},},
     {"id":{"name":"scr_set_defaults_for_text","path":"scripts/scr_set_defaults_for_text/scr_set_defaults_for_text.yy",},},
     {"id":{"name":"scr_text_colour","path":"scripts/scr_text_colour/scr_text_colour.yy",},},

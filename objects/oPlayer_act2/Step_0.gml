@@ -1,8 +1,13 @@
 get_player_inputs();
 
-x_dir = rightKey - leftKey;
-y_dir = downKey - upKey;
-
+if !instance_exists(oTextbox) {
+	x_dir = rightKey - leftKey;
+	y_dir = downKey - upKey;
+}
+else {
+	x_dir = 0;
+	y_dir = 0;
+}
 if x_dir != 0 && y_dir != 0 {
 	// multiply diagonal movement by 1/root(2) so the speed is the same
 	move_factor = 1/sqrt(2)

@@ -179,5 +179,28 @@ if draw_char == text_length[page] && page == page_count - 1 {
 
 //draw the text
 for (var c = 0; c < draw_char; c++) {
-	draw_text(char_x[c, page], char_y[c, page], char[c, page]);
+	//text VFX
+	//floaty text
+	var _float_y = 0;
+	if float_text[c, page] == true {
+		float_dir[c, page] -= 6;
+		_float_y = dsin(float_dir[c, page])*4;
+	}
+	//shaky text
+	var _shake_x = 0;
+	var _shake_y = 0;
+	if shake_text[c, page] == true {
+		shake_timer[c, page]--;
+		if shake_timer[c, page] <= 0 {
+			shake_timer[c, page] = irandom_range(1, 2);
+			shake_dir[c, page] = irandom(360);
+			
+		}
+		_shake_x = lengthdir_x(shake_intensity[c, page], shake_dir[c, page]);
+		_shake_y = lengthdir_y(shake_intensity[c, page], shake_dir[c, page]);
+	}
+	
+	
+	
+	draw_text_color(char_x[c, page] + _shake_x, char_y[c, page] + _float_y + _shake_y, char[c, page], col_1[c, page], col_2[c, page], col_3[c, page], col_4[c, page], 1);
 }

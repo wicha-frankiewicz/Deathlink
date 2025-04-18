@@ -10,6 +10,7 @@ function scr_game_text(_text_id){
 			scr_text("I don't know whats wrong with me...");
 			scr_option("Hey don't worry about it", "npc 1 - save");
 			scr_option("You serve no purpose", "npc 1 - encourage");
+				scr_text_colour(0, 40, c_red, c_red, c_red, c_red);
 			break;
 			case "npc 1 - save":
 				scr_text("You're right...");

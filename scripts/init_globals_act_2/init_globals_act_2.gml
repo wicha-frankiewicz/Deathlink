@@ -1,5 +1,4 @@
-// Script assets have changed for v2.3.0 see
-// https://help.yoyogames.com/hc/en-us/articles/360005277377 for more information
+
 function init_globals_act_2(){
 	if !global.act_2_entered {
 		
@@ -7,6 +6,9 @@ function init_globals_act_2(){
 		
 		global.npc_1_saved = false;
 		global.npc_1_killed = false;
+		
+		global.npc_helper_init = false;
+		global.npc_helper_hostile = false;
 		
 		global.kills = 0;
 		

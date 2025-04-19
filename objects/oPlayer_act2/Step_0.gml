@@ -1,5 +1,12 @@
 get_player_inputs();
 
+if shiftKeyPressed {
+	move_spd = 8;	
+}
+else {
+	move_spd = 5;	
+}
+
 if !instance_exists(oTextbox) {
 	x_dir = rightKey - leftKey;
 	y_dir = downKey - upKey;
@@ -10,7 +17,7 @@ else {
 }
 if x_dir != 0 && y_dir != 0 {
 	// multiply diagonal movement by 1/root(2) so the speed is the same
-	move_factor = 1/sqrt(2)
+	move_factor = 1/sqrt(2);
 }
 else {
 	move_factor = 1;	

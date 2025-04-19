@@ -12,7 +12,10 @@
     "name":"Npc's",
     "path":"folders/Objects/Act II Objects/Npc's.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"oMovingObject",
+    "path":"objects/oMovingObject/oMovingObject.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

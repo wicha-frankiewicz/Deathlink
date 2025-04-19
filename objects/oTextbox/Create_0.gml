@@ -42,4 +42,4 @@ sound_delay_timer = 0;
 
 //pause timer
 text_pause_timer = 0;
-text_pause_frames = 15;
+text_pause_frames = 8;

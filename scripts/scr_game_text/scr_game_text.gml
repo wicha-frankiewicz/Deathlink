@@ -10,6 +10,7 @@ function scr_game_text(_text_id){
 			scr_text("I've been struggling a lot latelty", 1);
 			scr_text("I don't know whats wrong with me...", 1);
 				scr_text_shake(19, 23, 1.5);
+				
 			scr_option("Hey don't worry about it", "npc 1 - save");
 			scr_option("You serve no purpose", "npc 1 - encourage");
 				scr_option_colour(1, c_red);
@@ -22,6 +23,7 @@ function scr_game_text(_text_id){
 				break;
 			case "npc 1 - encourage":
 				scr_text("Huh?", 1);
+				
 				scr_option("...", "npc 1 - spare");
 				scr_option("Just do it!!!", "npc 1 - kill");
 					scr_option_colour(1, c_red);
@@ -46,6 +48,90 @@ function scr_game_text(_text_id){
 				scr_text("A pool of blood");
 				scr_text(global.kill_feeling[global.kills]);
 					scr_text_colour(0, 30, c_red, c_red, c_red, c_red);
+				break;
+				
+		case "npc helper init":
+			scr_text("Hello there!", 1);
+			
+			scr_option("AAAAAAA", "npc helper next_op1");
+				scr_option_shake(0, 1);
+			scr_option("Hi!", "npc helper next_op2");
+			break;
+			
+			case "npc helper next_op1":
+				scr_text("I get that a lot... Yes I can talk!", 1);
+				scr_text("And I can help you around here if you're lost!", 1);
+				scr_text("Anyway, my names Pop Tart... Whats yours?", 1);
+					scr_text_colour(17, 24, c_yellow, c_yellow, c_white, c_white);
+					
+				scr_option("...", "npc helper next_2");
+				scr_option("I don't know", "npc helper next_2");
+				break;
+				
+			case "npc helper next_op2":
+				scr_text("I can help you around here if you're lost!", 1);
+				scr_text("My names Pop Tart... Whats yours?", 1);
+					scr_text_colour(9, 16, c_yellow, c_yellow, c_white, c_white);
+				
+				scr_option("...", "npc helper next_2");
+				scr_option("I don't know", "npc helper next_2");
+				break;
+				
+			case "npc helper next_2":
+				if global.kills > 0 {
+					scr_text("Don't be silly", 1);
+					scr_text("I know what you've done");
+						scr_text_colour(0, 100, c_red, c_red, c_red, c_red);
+					scr_text("Murderer...");
+						scr_text_colour(0, 50, c_red, c_red, c_red, c_red);
+						scr_text_shake(0, 50, 2);
+					oNpc_Helper.text_id = "npc helper hostile";
+					global.npc_helper_hostile = true;
+
+				}
+				else {
+					scr_text("I understand, you must be lost... Nice to meet you anyway", 1);
+					oNpc_Helper.text_id = "npc helper";
+					global.npc_helper_init = true;
+				}
+				break;
+					
+			case "npc helper hostile":
+				scr_text("I don't talk to murderers...");
+					scr_text_colour(0, 50, c_red, c_red, c_red, c_red);
+					scr_text_shake(16, 50, 2);
+					break;
+					
+			case "npc helper":
+				scr_text("Hi! How can I help?", 1);
+				if global.kills > 0 {
+					scr_option("got any tips?", "npc helper next_2");
+					scr_option("Nevermind", "npc helper next_2");
+				}
+				else {
+					scr_option("got any tips?", "npc helper tips");
+					scr_option("nevermind", "npc helper finish");
+				}
+				break;
+				
+			case "npc helper tips":
+				switch irandom(1) {
+					case 0:
+						scr_text("Don't push random buttons!", 1);
+						break;
+					case 1: 
+						scr_text("Make as many friends as you can while you're here!", 1);
+						break;
+				}
+
+					scr_text("Anything else");
+				
+				scr_option("Got any tips?", "npc helper tips");
+				scr_option("No thanks!", "npc helper finish");
+				break;
+				
+			case "npc helper finish":
+				scr_text("No problem!", 1);
 				break;
 	}
 }

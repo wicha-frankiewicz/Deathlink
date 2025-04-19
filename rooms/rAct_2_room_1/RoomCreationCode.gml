@@ -1,0 +1,1 @@
+init_globals_act_2();

@@ -94,18 +94,26 @@ if text_pause_timer <= 0 {
 			if sound_delay_timer <= 0 {
 				sound_delay_timer = sound_delay_frames;	
 				audio_sound_pitch(snd[page], random_range(0.8, 1.2));
-				
-				switch(irandom_range(1, 3)) {
+				switch snd[page] {
+					case 0:
+						//play no sound for now (interacting with object)
+						break;
+					//npc 1 (or any npc for now)
 					case 1:
-						audio_play_sound(sndDialogue_1, 1, false);
-						break;
-					case 2:
-						audio_play_sound(sndDialogue_2, 1, false);
-						break;
-					case 3:
-						audio_play_sound(sndDialogue_3, 1, false);
+						switch(irandom_range(1, 3)) {
+							case 1:
+								audio_play_sound(sndDialogue_1, 1, false);
+								break;
+							case 2:
+								audio_play_sound(sndDialogue_2, 1, false);
+								break;
+							case 3:
+								audio_play_sound(sndDialogue_3, 1, false);
+								break;
+						}
 						break;
 				}
+				
 				
 			}
 			else {

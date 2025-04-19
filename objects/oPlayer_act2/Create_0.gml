@@ -6,3 +6,5 @@ y_vel = 0;
 
 move_spd = 5;
 move_factor = 1;
+
+depth = -999;

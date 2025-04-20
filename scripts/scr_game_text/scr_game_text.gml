@@ -4,7 +4,7 @@ function scr_game_text(_text_id){
 	switch (_text_id) {
 		case "":
 			break;
-		//all interactions with crying child
+		//----- CRYING CHILD -----//
 		case "npc 1":
 			scr_text("...");
 			scr_text("I've been struggling a lot latelty", 1);
@@ -49,6 +49,8 @@ function scr_game_text(_text_id){
 				scr_text(global.kill_feeling[global.kills]);
 					scr_text_colour(0, 30, c_red, c_red, c_red, c_red);
 				break;
+				
+		// ----- HELPER NPC ----- //
 				
 		case "npc helper init":
 			scr_text("Hello there!", 1);
@@ -132,6 +134,65 @@ function scr_game_text(_text_id){
 				
 			case "npc helper finish":
 				scr_text("No problem!", 1);
+				break;
+				
+		// ----- HELICOPTER NPC ----- //
+				
+		case "npc helicopter init":
+			oNpc_Helicopter.text_id = "npc helicopter";
+			global.npc_helicopter_init = true;
+			
+			scr_text("Um... Hi, please help me!", 1);
+			scr_text("I'm supposed to fly like a helicopter, but I don't have my special propellor...", 1);
+				scr_text_colour(59, 100, c_yellow, c_yellow, c_yellow, c_yellow);
+			scr_text("Normally I would get past those annoying blue fucks by flying over them, but without my propellor I'm stuck here", 1);
+				scr_text_float(46, 51);
+			scr_option("Where can I find it?", "npc hellicopter - locate");
+			scr_option("How is it 'Special'?", "npc helicopter - propellor info");
+			scr_option("Ok sure!", "npc helicopter - thank");
+			break;
+			
+			case "npc helicopter - thank":
+				scr_text("Thanks bbg!", 1);
+				scr_text("If you need any help, ask!", 1);
+				scr_text("Not that I'll be able to do anything though", 1);
+				break;
+				
+			case "npc hellicopter - locate":
+				scr_text("I don't know, but the engineer drugged me to sleep and stole my propellor", 1);
+					scr_text_colour(22, 30, c_yellow, c_yellow, c_yellow, c_yellow);
+				scr_text("He usually hangs out east from here", 1);
+				scr_text_colour(21, 24, c_yellow, c_yellow, c_yellow, c_yellow);
+				scr_text("Anything else?", 1);
+				
+				scr_option("Where can I find the propellor?", "npc hellicopter - locate");
+				scr_option("How is the propellor 'Special'?", "npc helicopter - propellor info");
+				scr_option("All Good!", "npc helicopter - good luck");
+				break;
+				
+			case "npc helicopter - propellor info":
+				scr_text("Well, I need it to live!", 1);
+				scr_text("If it is destroyed, I will die instantly", 1);
+				scr_text("Its also razor sharp, it will cut through aaaanything!", 1)
+					scr_text_float(42, 60);
+				scr_text("anything else?");
+				
+				scr_option("Where can I find the propellor?", "npc hellicopter - locate");
+				scr_option("How is the propellor 'Special'?", "npc helicopter - propellor info");
+				scr_option("All Good!", "npc helicopter - good luck");
+				break;
+				
+			case "npc helicopter - good luck":
+				scr_text("Good Luck!!!", 1);
+				break;
+				
+			case "npc helicopter":
+				scr_text("Hello again!", 1);
+				scr_text("Any progress?", 1);
+				
+				scr_option("Where can I find the propellor?", "npc hellicopter - locate");
+				scr_option("How is the propellor 'Special'?", "npc helicopter - propellor info");
+				scr_option("All Good!", "npc helicopter - good luck");
 				break;
 	}
 }

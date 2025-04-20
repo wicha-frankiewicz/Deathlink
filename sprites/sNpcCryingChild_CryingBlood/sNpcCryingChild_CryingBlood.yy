@@ -34,8 +34,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Global Sprites",
-    "path":"folders/Sprites/Global Sprites.yy",
+    "name":"Act II Sprites",
+    "path":"folders/Sprites/Act II Sprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

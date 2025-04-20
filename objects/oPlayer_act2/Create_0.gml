@@ -10,3 +10,6 @@ move_factor = 1;
 depth = -999;
 
 collision_obj = noone;
+
+spawn_x = x;
+spawn_y = y;

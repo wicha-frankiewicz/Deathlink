@@ -13,3 +13,6 @@ collision_obj = noone;
 
 spawn_x = x;
 spawn_y = y;
+
+//to prevent a crash on entering act 2
+spaceKeyPressed = 0;

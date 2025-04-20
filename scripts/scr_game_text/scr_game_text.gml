@@ -197,6 +197,12 @@ function scr_game_text(_text_id){
 				
 		//----- NOTES -----//
 		
+		case "note - act ii":
+			scr_text("It's a note");
+			scr_text("\"Welcome to Act II\"");
+			scr_text("Whatever that means");
+			break;
+		
 		case "note - blue fucks":
 			scr_text("It's a note");
 			scr_text("\"I hate these blue fucks... Don't touch them. Fly Over them if possible\"");

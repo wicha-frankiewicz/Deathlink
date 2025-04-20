@@ -9,8 +9,8 @@
   "name":"oSaw_Blue",
   "overriddenProperties":[],
   "parent":{
-    "name":"Act II Objects",
-    "path":"folders/Objects/Act II Objects.yy",
+    "name":"Obstacles",
+    "path":"folders/Objects/Act II Objects/Obstacles.yy",
   },
   "parentObjectId":{
     "name":"oSaw",

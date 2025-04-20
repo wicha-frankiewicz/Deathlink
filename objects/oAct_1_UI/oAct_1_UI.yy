@@ -9,8 +9,8 @@
   "name":"oAct_1_UI",
   "overriddenProperties":[],
   "parent":{
-    "name":"Other",
-    "path":"folders/Objects/Act I Objects/Other.yy",
+    "name":"UI",
+    "path":"folders/Objects/Act I Objects/UI.yy",
   },
   "parentObjectId":null,
   "persistent":true,

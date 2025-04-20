@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Act II Sprites",
-    "path":"folders/Sprites/Act II Sprites.yy",
+    "name":"Walls",
+    "path":"folders/Sprites/Act II Sprites/Walls.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

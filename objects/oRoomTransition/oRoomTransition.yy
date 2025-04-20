@@ -9,8 +9,8 @@
   "name":"oRoomTransition",
   "overriddenProperties":[],
   "parent":{
-    "name":"Act II Objects",
-    "path":"folders/Objects/Act II Objects.yy",
+    "name":"Walls",
+    "path":"folders/Objects/Act II Objects/Walls.yy",
   },
   "parentObjectId":null,
   "persistent":false,

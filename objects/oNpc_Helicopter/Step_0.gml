@@ -4,6 +4,7 @@
 // Inherit the parent event
 event_inherited();
 
+//sprite speaking
 if instance_exists(oTextbox) {
 	show_debug_message(oTextbox.draw_char);
 	show_debug_message(string_length(oTextbox.text[oTextbox.page]));
@@ -17,6 +18,8 @@ if instance_exists(oTextbox) {
 else {
 	sprite_index = sNpcHelicopter;	
 }
+
+//flipping the sprite to face the player
 
 if oPlayer_act2.x < bbox_left && image_xscale = instance_image_xscale{
 	image_xscale = -instance_image_xscale;

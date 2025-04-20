@@ -194,5 +194,12 @@ function scr_game_text(_text_id){
 				scr_option("How is the propellor 'Special'?", "npc helicopter - propellor info");
 				scr_option("All Good!", "npc helicopter - good luck");
 				break;
+				
+		//----- NOTES -----//
+		
+		case "note - blue fucks":
+			scr_text("It's a note");
+			scr_text("\"I hate these blue fucks... Don't touch them. Fly Over them if possible\"");
+			break;
 	}
 }

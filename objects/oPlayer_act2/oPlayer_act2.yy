@@ -11,8 +11,8 @@
   "name":"oPlayer_act2",
   "overriddenProperties":[],
   "parent":{
-    "name":"Act II Objects",
-    "path":"folders/Objects/Act II Objects.yy",
+    "name":"Player",
+    "path":"folders/Objects/Act II Objects/Player.yy",
   },
   "parentObjectId":null,
   "persistent":true,

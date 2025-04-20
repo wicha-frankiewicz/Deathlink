@@ -13,8 +13,8 @@
   "name":"oPlayer_act1",
   "overriddenProperties":[],
   "parent":{
-    "name":"Other",
-    "path":"folders/Objects/Act I Objects/Other.yy",
+    "name":"Player",
+    "path":"folders/Objects/Act I Objects/Player.yy",
   },
   "parentObjectId":null,
   "persistent":false,

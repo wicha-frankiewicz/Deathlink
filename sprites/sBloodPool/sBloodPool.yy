@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Act II Sprites",
-    "path":"folders/Sprites/Act II Sprites.yy",
+    "name":"Npc Sprites",
+    "path":"folders/Sprites/Act II Sprites/Npc Sprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

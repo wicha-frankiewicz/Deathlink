@@ -44,8 +44,8 @@
   },
   "origin":0,
   "parent":{
-    "name":"Act II Sprites",
-    "path":"folders/Sprites/Act II Sprites.yy",
+    "name":"Dialogue System",
+    "path":"folders/Sprites/Act II Sprites/Dialogue System.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

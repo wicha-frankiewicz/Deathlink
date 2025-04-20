@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_set_defaults_for_text",
   "parent":{
-    "name":"Dialogue System",
-    "path":"folders/Scripts/Act II scripts/Dialogue System.yy",
+    "name":"Other Text Scripts",
+    "path":"folders/Scripts/Act II scripts/Dialogue System/Other Text Scripts.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

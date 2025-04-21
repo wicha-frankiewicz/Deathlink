@@ -223,6 +223,39 @@ function scr_game_text(_text_id){
 				scr_option("All Good!", "npc helicopter - good luck");
 				break;
 				
+		//----- ENGINEER -----//
+		case "npc engineer init":
+			scr_text("What the fuck", 1);
+			scr_text("How did you get past that???", 1);
+			scr_text("Oh I remember...", 1);
+			scr_text("That laser only kills good-looking people", 1);
+				scr_text_float(22, 33);
+			scr_text("\"NYEHEHEHEHEHEE!!!!!!!!!!!\"", 1);
+				scr_text_shake(1, 25, 2);
+				
+			scr_option("...", "npc engineer init next_op1");
+			scr_option("Your laugh is really irritating", "npc engineer init next_op2");
+			break;
+			
+			case "npc engineer init next_op1":
+				oNpc_Engineer.text_id = "npc engineer init next"; //for cutscene synchronisation
+				scr_text("Well that was fun to watch!", 1);
+				scr_text("Guess I'll see you later... NOT!!!", 1);
+				scr_text("\"NYEHEHEHEHEHEE!!!!!!!!!!!\"", 1);
+					scr_text_shake(1, 25, 2);
+				global.npc_engineer_init = true;
+				break;
+					
+			case "npc engineer init next_op2":
+				oNpc_Engineer.text_id = "npc engineer init next"; //for cutscene synchronisation
+				scr_text("Shut the fuck up", 1);
+				scr_text("My laugh is INCREDIBLE", 1);
+				scr_text("\"NYEHEHEHEHEHEE!!!!!!!!!!!\"", 1);
+					scr_text_shake(1, 25, 2);
+				global.npc_engineer_init = true;
+				break;
+				
+				
 		//----- NOTES -----//
 		
 		case "note - act ii":

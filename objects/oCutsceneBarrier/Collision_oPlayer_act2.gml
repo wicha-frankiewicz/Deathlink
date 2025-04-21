@@ -1,0 +1,1 @@
+scr_game_cutscenes(cutscene_id, self);

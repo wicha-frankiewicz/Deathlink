@@ -1,11 +1,11 @@
 {
   "$GMSprite":"",
-  "%Name":"sEngineer",
+  "%Name":"sNpcEngineer_Manic_Walking",
   "bboxMode":0,
   "bbox_bottom":28,
   "bbox_left":0,
   "bbox_right":31,
-  "bbox_top":7,
+  "bbox_top":4,
   "collisionKind":1,
   "collisionTolerance":0,
   "DynamicTexturePage":false,
@@ -13,6 +13,9 @@
   "For3D":false,
   "frames":[
     {"$GMSpriteFrame":"","%Name":"92319da8-e752-474b-afba-6049c7f8f815","name":"92319da8-e752-474b-afba-6049c7f8f815","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"7169b888-4ed7-4b7f-a40c-65ef557959c2","name":"7169b888-4ed7-4b7f-a40c-65ef557959c2","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"5f221f76-ee38-4cf5-896b-839ac1ce57e6","name":"5f221f76-ee38-4cf5-896b-839ac1ce57e6","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"","%Name":"4e4ef6b2-9df5-47ad-a6ec-fe1687399813","name":"4e4ef6b2-9df5-47ad-a6ec-fe1687399813","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -21,7 +24,7 @@
   "layers":[
     {"$GMImageLayer":"","%Name":"d1739f3e-0ebe-4f83-8511-6e46cc0402f7","blendMode":0,"displayName":"default","isLocked":false,"name":"d1739f3e-0ebe-4f83-8511-6e46cc0402f7","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"sEngineer",
+  "name":"sNpcEngineer_Manic_Walking",
   "nineSlice":null,
   "origin":4,
   "parent":{
@@ -33,7 +36,7 @@
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"",
-    "%Name":"sEngineer",
+    "%Name":"sNpcEngineer_Manic_Walking",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -49,7 +52,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":1.0,
+    "length":4.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -57,7 +60,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"sEngineer",
+    "name":"sNpcEngineer_Manic_Walking",
     "playback":1,
     "playbackSpeed":0.0,
     "playbackSpeedType":0,
@@ -69,8 +72,17 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"92319da8-e752-474b-afba-6049c7f8f815","path":"sprites/sEngineer/sEngineer.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"92319da8-e752-474b-afba-6049c7f8f815","path":"sprites/sNpcEngineer_Manic_Walking/sNpcEngineer_Manic_Walking.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"58d4fcec-9cc8-45dd-a85f-16f5aab7faa2","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7169b888-4ed7-4b7f-a40c-65ef557959c2","path":"sprites/sNpcEngineer_Manic_Walking/sNpcEngineer_Manic_Walking.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"bb6f3cfc-b60e-45ec-9a70-974e27dcabaa","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"5f221f76-ee38-4cf5-896b-839ac1ce57e6","path":"sprites/sNpcEngineer_Manic_Walking/sNpcEngineer_Manic_Walking.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"f52cf15e-5551-42b8-9815-9ad12e7f00f1","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"4e4ef6b2-9df5-47ad-a6ec-fe1687399813","path":"sprites/sNpcEngineer_Manic_Walking/sNpcEngineer_Manic_Walking.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"de1ce447-c94c-4e27-ab57-2d2d3f58ab3c","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

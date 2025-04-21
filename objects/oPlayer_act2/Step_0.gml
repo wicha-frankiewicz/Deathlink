@@ -7,7 +7,7 @@ else {
 	move_spd = 5;	
 }
 
-if !instance_exists(oTextbox) {
+if !instance_exists(oTextbox) && !global.cutscene {
 	x_dir = rightKey - leftKey;
 	y_dir = downKey - upKey;
 }

@@ -6,8 +6,6 @@ event_inherited();
 
 //sprite speaking
 if instance_exists(oTextbox) {
-	show_debug_message(oTextbox.draw_char);
-	show_debug_message(string_length(oTextbox.text[oTextbox.page]));
 	if oTextbox.draw_char != string_length(oTextbox.text[oTextbox.page]) {
 		sprite_index = sNpcHelicopter_Speaking;
 	}

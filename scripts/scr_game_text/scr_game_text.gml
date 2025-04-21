@@ -53,7 +53,7 @@ function scr_game_text(_text_id){
 		// ----- HELPER NPC ----- //
 				
 		case "npc helper init":
-			scr_text("Hello there!", 1);
+			scr_text("Hello there traveller!", 1);
 			
 			scr_option("AAAAAAA", "npc helper next_op1");
 				scr_option_shake(0, 1);
@@ -66,8 +66,8 @@ function scr_game_text(_text_id){
 				scr_text("Anyway, my names Pop Tart... Whats yours?", 1);
 					scr_text_colour(17, 24, c_yellow, c_yellow, c_white, c_white);
 					
-				scr_option("...", "npc helper next_2");
-				scr_option("I don't know", "npc helper next_2");
+				scr_option("...", "npc helper next_2_op1");
+				scr_option("Your name is a food?", "npc helper next_2_op2");
 				break;
 				
 			case "npc helper next_op2":
@@ -75,11 +75,11 @@ function scr_game_text(_text_id){
 				scr_text("My names Pop Tart... Whats yours?", 1);
 					scr_text_colour(9, 16, c_yellow, c_yellow, c_white, c_white);
 				
-				scr_option("...", "npc helper next_2");
-				scr_option("I don't know", "npc helper next_2");
+				scr_option("...", "npc helper next_2_op1");
+				scr_option("Your name is a food", "npc helper next_2_op2");
 				break;
 				
-			case "npc helper next_2":
+			case "npc helper next_2_op1":
 				if global.kills > 0 {
 					scr_text("Don't be silly", 1);
 					scr_text("I know what you've done");
@@ -93,6 +93,26 @@ function scr_game_text(_text_id){
 				}
 				else {
 					scr_text("I understand, you must be lost... Nice to meet you anyway", 1);
+					oNpc_Helper.text_id = "npc helper";
+					global.npc_helper_init = true;
+				}
+				break;
+			case "npc helper next_2_op2":
+				if global.kills > 0 {
+					scr_text("Don't be silly", 1);
+					scr_text("I know what you've done");
+						scr_text_colour(0, 100, c_red, c_red, c_red, c_red);
+					scr_text("Murderer...");
+						scr_text_colour(0, 50, c_red, c_red, c_red, c_red);
+						scr_text_shake(0, 50, 2);
+					oNpc_Helper.text_id = "npc helper hostile";
+					global.npc_helper_hostile = true;
+
+				}
+				else {
+					scr_text("Your name's \"Your name is a food?\"?", 1);
+						scr_text_colour(12, 33, c_yellow, c_yellow, c_white, c_white);
+					scr_text("What a shit name... but fair enough", 1);
 					oNpc_Helper.text_id = "npc helper";
 					global.npc_helper_init = true;
 				}
@@ -112,6 +132,9 @@ function scr_game_text(_text_id){
 				}
 				else {
 					scr_option("got any tips?", "npc helper tips");
+					if global.npc_helicopter_mentioned_engineer {
+							scr_option("Where is the engineer?", "npc helper - engineer");
+					}
 					scr_option("nevermind", "npc helper finish");
 				}
 				break;
@@ -132,6 +155,12 @@ function scr_game_text(_text_id){
 				scr_option("No thanks!", "npc helper finish");
 				break;
 				
+			case "npc helper - engineer":
+				scr_text("The engineer? Just head east from here!", 1);
+					scr_text_colour(24, 27, c_yellow, c_yellow, c_yellow, c_yellow);
+				scr_text("Be careful with the lasers though");
+				break;
+				
 			case "npc helper finish":
 				scr_text("No problem!", 1);
 				break;
@@ -147,7 +176,7 @@ function scr_game_text(_text_id){
 				scr_text_colour(59, 100, c_yellow, c_yellow, c_yellow, c_yellow);
 			scr_text("Normally I would get past those annoying blue fucks by flying over them, but without my propellor I'm stuck here", 1);
 				scr_text_float(46, 51);
-			scr_option("Where can I find it?", "npc hellicopter - locate");
+			scr_option("Where can I find it?", "npc hellicopter - engineer");
 			scr_option("How is it 'Special'?", "npc helicopter - propellor info");
 			scr_option("Ok sure!", "npc helicopter - thank");
 			break;
@@ -158,11 +187,10 @@ function scr_game_text(_text_id){
 				scr_text("Not that I'll be able to do anything though", 1);
 				break;
 				
-			case "npc hellicopter - locate":
+			case "npc hellicopter - engineer":
+				global.npc_helicopter_mentioned_engineer = true;
 				scr_text("I don't know, but the engineer drugged me to sleep and stole my propellor", 1);
 					scr_text_colour(22, 30, c_yellow, c_yellow, c_yellow, c_yellow);
-				scr_text("He usually hangs out east from here", 1);
-				scr_text_colour(21, 24, c_yellow, c_yellow, c_yellow, c_yellow);
 				scr_text("Anything else?", 1);
 				
 				scr_option("Where can I find the propellor?", "npc hellicopter - locate");

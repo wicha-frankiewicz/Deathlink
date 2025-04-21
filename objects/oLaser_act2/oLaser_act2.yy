@@ -1,20 +1,19 @@
 {
   "$GMObject":"",
-  "%Name":"oSaw_Blue",
+  "%Name":"oLaser_act2",
   "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"oSaw_Blue",
+  "name":"oLaser_act2",
   "overriddenProperties":[],
   "parent":{
     "name":"Obstacles",
     "path":"folders/Objects/Act II Objects/Obstacles.yy",
   },
   "parentObjectId":{
-    "name":"oSaw",
-    "path":"objects/oSaw/oSaw.yy",
+    "name":"oLaser",
+    "path":"objects/oLaser/oLaser.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,
@@ -33,10 +32,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"sSawBlue",
-    "path":"sprites/sSawBlue/sSawBlue.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }

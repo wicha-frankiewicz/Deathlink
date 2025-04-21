@@ -9,44 +9,63 @@ y_end = y;
 
 switch (point_dir) {
 	case "L":
-		while (!place_meeting(x_end, y_end, oWall_act1) && abs(x-x_end) < 2000) {
+		while (!place_meeting(x_end, y_end, collision_obj_1) && abs(x-x_end) < 2000) {
 			x_end -= 8;
 			
 		}
-		while (place_meeting(x_end, y_end, oWall_act1) && abs(x-x_end) < 1998) {
+		while (place_meeting(x_end, y_end, collision_obj_1) && abs(x-x_end) < 1998) {
 			x_end += 1;
 		}
 		y_start = y-3;
 		y_end = y+3;
 		break;
 	case "R":
-		while (!place_meeting(x_end, y_end, oWall_act1) && abs(x-x_end) < 2000) {
+		while (!place_meeting(x_end, y_end, collision_obj_1) && abs(x-x_end) < 2000) {
 			x_end += 8;
 			
 		}
-		while (place_meeting(x_end, y_end, oWall_act1) && abs(x-x_end) < 1998) {
-			x_end -= 1;
+		//check if the laser is squished in between a wall and ghost wall
+		//if so, the laser behaves slightly differently
+		
+		//note: i noly added this code for this case as it can only
+		//happen for 1 particular laser that sits on a wall 
+		//(which points right)
+		if instance_place(x_end, y_end, collision_obj_2) == noone {
+			while (place_meeting(x_end, y_end, collision_obj_1) && abs(x-x_end) < 1998) {
+				x_end -= 1;
+			}
+		}
+		else {
+			while (place_meeting(x_end, y_end, collision_obj_2) && abs(x-x_end) < 1998) {
+				x_end -= 1;
+			}
+			x_end += 2;
 		}
 		y_start = y-3;
 		y_end = y+3;
 		break;
 	case "U":
-		while (!place_meeting(x_end, y_end, oWall_act1) && abs(y-y_end) < 2000) {
+		while (!place_meeting(x_end, y_end, collision_obj_1) && abs(y-y_end) < 2000) {
 			y_end -= 8;
 			
 		}
-		while (place_meeting(x_end, y_end, oWall_act1) && abs(y-y_end) < 1998) {
+		while (place_meeting(x_end, y_end, collision_obj_1) && abs(y-y_end) < 1998) {
 			y_end += 1;
 		}
 		x_start = x-3;
 		x_end = x+3;
 		break;
 	case "D":
-		while (!place_meeting(x_end, y_end, oWall_act1) && abs(y-y_end) < 2000) {
+		/*
+		if place_meeting(x_end, y_end, collision_obj_1) {
+			y_end += 16;	
+		}
+		*/
+		while (!place_meeting(x_end, y_end, collision_obj_1) && abs(y-y_end) < 2000) {
 			y_end += 8;
 			
 		}
-		while (place_meeting(x_end, y_end, oWall_act1) && abs(y-y_end) < 1998) {
+		while (place_meeting(x_end, y_end, collision_obj_1) && abs(y-y_end) < 1998) {
 			y_end -= 1;
 		}
 		x_start = x-3;
@@ -55,6 +74,12 @@ switch (point_dir) {
 }
 
 //to fix offset issues, idk why it happens 
+
+//UPDATE:	it was happending because of the collision mask i was using (sSpike) which
+//			has different height and width dimensions (and its a large hitbox). I fixed
+//			this using a pixel for the collision mask
+
+/*
 if point_dir == "D"{
 	x_start += 21;
 	x_end += 21;
@@ -69,6 +94,9 @@ if point_dir == "R" {
 	y_start -= 12;
 	y_end -= 12;
 }
+*/
+
+//show_debug_message([x_start, y_start, x_end, y_end]);
 
 
 
@@ -76,10 +104,10 @@ if point_dir == "R" {
 var x_temp = x;
 var y_temp = y;
 
-if collision_rectangle(x_start, y_start, x_end, y_end, oPlayer_act1, false, true) {
+if collision_rectangle(x_start, y_start, x_end, y_end, collision_plyr, false, true) {
 	//so we can use the player's collision logic
-	x = oPlayer_act1.x;
-	y = oPlayer_act1.y;
+	x = collision_plyr.x;
+	y = collision_plyr.y;
 }
 
 

@@ -5,6 +5,6 @@ animation_frame++;
 
 image_index = base_image_index + image_index_offset;
 
-show_debug_message(image_index_offset);
+//show_debug_message(image_index_offset);
 
 draw_self();

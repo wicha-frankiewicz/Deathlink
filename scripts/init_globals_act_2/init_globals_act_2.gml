@@ -4,6 +4,8 @@ function init_globals_act_2(){
 		
 		global.act_2_entered = true;
 		
+		//--- global vars for npc's ---//
+		
 		global.npc_1_saved = false;
 		global.npc_1_killed = false;
 		
@@ -11,6 +13,11 @@ function init_globals_act_2(){
 		global.npc_helper_hostile = false;
 		
 		global.npc_helicopter_init = false;
+		global.npc_helicopter_mentioned_engineer = false;
+		global.npc_helicopter_propellor_found = false;
+		global.npc_helicopter_quest_complete = false;
+		
+		//--- global vars for kills ---//
 		
 		global.kills = 0;
 		

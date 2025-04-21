@@ -4,7 +4,7 @@
 // Inherit the parent event
 event_inherited();
 
-mask_index = sSpike;
+mask_index = sPixel;
 sprite_index = -1;
 
 col = c_blue;
@@ -17,3 +17,7 @@ y_end = y;
 // L, R, U, or D, default is L
 point_dir = "L";
 
+collision_obj_1 = oWall_act1;
+collision_obj_2 = oGhostWall;
+
+collision_plyr = oPlayer_act1;

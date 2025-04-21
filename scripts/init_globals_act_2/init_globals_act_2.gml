@@ -12,12 +12,13 @@ function init_globals_act_2(){
 		global.npc_helper_init = false;
 		global.npc_helper_hostile = false;
 		
-		global.npc_helicopter_init = false;
+		global.npc_helicopter_init = true;
 		global.npc_helicopter_mentioned_engineer = false;
 		global.npc_helicopter_propellor_found = false;
 		global.npc_helicopter_quest_complete = false;
 		
-		global.npc_engineer_init = false;
+		global.npc_engineer_init = true;
+		global.npc_engineer_fighting = false;
 		
 		//--- global vars for kills ---//
 		

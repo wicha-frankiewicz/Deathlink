@@ -65,5 +65,5 @@ x += x_vel;
 y += y_vel;
 
 if !instance_exists(oTextbox) {
-	interacting_with = noone;	
+	interacting_with = "";	
 }

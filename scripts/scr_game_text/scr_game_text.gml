@@ -139,26 +139,44 @@ function scr_game_text(_text_id){
 				}
 				break;
 				
+				
 			case "npc helper tips":
-				switch irandom(1) {
-					case 0:
-						scr_text("Don't push random buttons!", 1);
-						break;
-					case 1: 
-						scr_text("Make as many friends as you can while you're here!", 1);
-						break;
-				}
-
-					scr_text("Anything else");
+				scr_text("nope!", 1)
+				scr_text("Was that helpful?", 1);
+				
+				scr_option("yes", "npc helper - thank you");
+				scr_option("yes", "npc helper - thank you");
+				scr_option("yes", "npc helper - thank you");
+				scr_option("yes", "npc helper - thank you");
+				scr_option("yes", "npc helper - thank you");
+				scr_option("yes", "npc helper - thank you");
+				scr_option("yes", "npc helper - thank you");
+				scr_option("yes", "npc helper - thank you");
+				break;
+				
+				
+			case "npc helper - thank you":
+				scr_text("Thank you!", 1);
+				scr_text("Anything else?", 1);
 				
 				scr_option("Got any tips?", "npc helper tips");
+				if global.npc_helicopter_mentioned_engineer {
+						scr_option("Where is the engineer?", "npc helper - engineer");
+				}
 				scr_option("No thanks!", "npc helper finish");
 				break;
 				
 			case "npc helper - engineer":
 				scr_text("The engineer? Just head east from here!", 1);
 					scr_text_colour(24, 27, c_yellow, c_yellow, c_yellow, c_yellow);
-				scr_text("Be careful with the lasers though");
+				scr_text("Be careful with the lasers though", 1);
+				scr_text("Anything else", 1);
+				
+				scr_option("Got any tips?", "npc helper tips");
+				if global.npc_helicopter_mentioned_engineer {
+						scr_option("Where is the engineer?", "npc helper - engineer");
+				}
+				scr_option("No thanks!", "npc helper finish");
 				break;
 				
 			case "npc helper finish":
@@ -176,7 +194,7 @@ function scr_game_text(_text_id){
 				scr_text_colour(59, 100, c_yellow, c_yellow, c_yellow, c_yellow);
 			scr_text("Normally I would get past those annoying blue fucks by flying over them, but without my propellor I'm stuck here", 1);
 				scr_text_float(46, 51);
-			scr_option("Where can I find it?", "npc hellicopter - engineer");
+			scr_option("Where can I find it?", "npc helicopter - engineer");
 			scr_option("How is it 'Special'?", "npc helicopter - propellor info");
 			scr_option("Ok sure!", "npc helicopter - thank");
 			break;
@@ -187,13 +205,13 @@ function scr_game_text(_text_id){
 				scr_text("Not that I'll be able to do anything though", 1);
 				break;
 				
-			case "npc hellicopter - engineer":
+			case "npc helicopter - engineer":
 				global.npc_helicopter_mentioned_engineer = true;
 				scr_text("I don't know, but the engineer drugged me to sleep and stole my propellor", 1);
 					scr_text_colour(22, 30, c_yellow, c_yellow, c_yellow, c_yellow);
 				scr_text("Anything else?", 1);
 				
-				scr_option("Where can I find the propellor?", "npc hellicopter - locate");
+				scr_option("Where can I find the propellor?", "npc helicopter - engineer");
 				scr_option("How is the propellor 'Special'?", "npc helicopter - propellor info");
 				scr_option("All Good!", "npc helicopter - good luck");
 				break;
@@ -205,7 +223,7 @@ function scr_game_text(_text_id){
 					scr_text_float(42, 60);
 				scr_text("anything else?");
 				
-				scr_option("Where can I find the propellor?", "npc hellicopter - locate");
+				scr_option("Where can I find the propellor?", "npc helicopter - engineer");
 				scr_option("How is the propellor 'Special'?", "npc helicopter - propellor info");
 				scr_option("All Good!", "npc helicopter - good luck");
 				break;
@@ -218,12 +236,13 @@ function scr_game_text(_text_id){
 				scr_text("Hello again!", 1);
 				scr_text("Any progress?", 1);
 				
-				scr_option("Where can I find the propellor?", "npc hellicopter - locate");
+				scr_option("Where can I find the propellor?", "npc helicopter - engineer");
 				scr_option("How is the propellor 'Special'?", "npc helicopter - propellor info");
 				scr_option("All Good!", "npc helicopter - good luck");
 				break;
 				
 		//----- ENGINEER -----//
+		
 		case "npc engineer init":
 			scr_text("What the fuck", 1);
 			scr_text("How did you get past that???", 1);
@@ -291,7 +310,8 @@ function scr_game_text(_text_id){
 			scr_text("I'm gonna sign my notes off like that now!", 1);
 			scr_text("NYEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHE!!!!!!!!!!!!!!!!!!!!!", 1);
 					scr_text_shake(0, 150, 2);
-			scr_text("Set up the fight later");
+			
+			global.npc_engineer_fighting = true;
 			break;
 			
 		case "npc engineer back_out":

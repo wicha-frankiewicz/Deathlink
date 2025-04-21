@@ -19,7 +19,7 @@ else {
 
 if portal_activated {
 	sprite_index = sPortalActivated;
-	image_index_offset = round(3*sin(animation_frame/(20*pi)));
+	image_index_offset = round(3*sin(animation_frame/(4*pi)));
 	animation_frame++;
 
 	image_index = base_image_index + image_index_offset;

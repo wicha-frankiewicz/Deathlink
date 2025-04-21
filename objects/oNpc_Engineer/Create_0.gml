@@ -12,5 +12,10 @@ instance_image_xscale = image_xscale;
 
 cutscene = false;
 
-text_id = "npc engineer init"
+if !global.npc_engineer_init {
+	text_id = "npc engineer init"
+}
+else {
+	text_id = "npc engineer"
+}
 

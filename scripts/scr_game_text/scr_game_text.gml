@@ -230,8 +230,8 @@ function scr_game_text(_text_id){
 			scr_text("Oh I remember...", 1);
 			scr_text("That laser only kills good-looking people", 1);
 				scr_text_float(22, 33);
-			scr_text("\"NYEHEHEHEHEHEE!!!!!!!!!!!\"", 1);
-				scr_text_shake(1, 25, 2);
+			scr_text("NYEHEHEHEHEHEE!!!!!!!!!!!", 1);
+				scr_text_shake(0, 25, 2);
 				
 			scr_option("...", "npc engineer init next_op1");
 			scr_option("Your laugh is really irritating", "npc engineer init next_op2");
@@ -241,8 +241,8 @@ function scr_game_text(_text_id){
 				oNpc_Engineer.text_id = "npc engineer init next"; //for cutscene synchronisation
 				scr_text("Well that was fun to watch!", 1);
 				scr_text("Guess I'll see you later... NOT!!!", 1);
-				scr_text("\"NYEHEHEHEHEHEE!!!!!!!!!!!\"", 1);
-					scr_text_shake(1, 25, 2);
+				scr_text("NYEHEHEHEHEHEE!!!!!!!!!!!", 1);
+					scr_text_shake(0, 25, 2);
 				global.npc_engineer_init = true;
 				break;
 					
@@ -250,11 +250,61 @@ function scr_game_text(_text_id){
 				oNpc_Engineer.text_id = "npc engineer init next"; //for cutscene synchronisation
 				scr_text("Shut the fuck up", 1);
 				scr_text("My laugh is INCREDIBLE", 1);
-				scr_text("\"NYEHEHEHEHEHEE!!!!!!!!!!!\"", 1);
-					scr_text_shake(1, 25, 2);
+				scr_text("NYEHEHEHEHEHEE!!!!!!!!!!!", 1);
+					scr_text_shake(0, 25, 2);
 				global.npc_engineer_init = true;
 				break;
 				
+		case "npc engineer":
+			scr_text("What do you want pipsqueak", 1);
+			
+			scr_option("...", "npc engineer get_lost");
+			if global.npc_helicopter_mentioned_engineer {
+				scr_option("Give the propellor back!", "npc engineer propellor");
+			}
+			else if global.npc_helicopter_init {
+				scr_option("Have you seen a propellor?", "npc engineer propellor");
+			}
+			break;
+		
+		case "npc engineer get_lost":
+			scr_text("THEN GET LOST", 1);
+			scr_text_shake(0, 25, 2);
+			scr_text("NYEHEHEHEHEHEE!!!!!!!!!!!", 1);
+					scr_text_shake(0, 25, 2);
+			break;
+			
+		case "npc engineer propellor":
+			scr_text("The propellor you say?", 1);
+				scr_text_colour(4, 12, c_yellow, c_yellow, c_yellow, c_yellow);
+			scr_text("If you want it, you'll have to TAKE IT OFF ME", 1);
+			
+			scr_option("Bring it on!", "npc engineer fight");
+			scr_option("Nevermind", "npc engineer back_out");
+			break;
+			
+		case "npc engineer fight":
+			scr_text("HAH!", 1);
+			scr_text("You stand NO CHANCE agaisnt the Great Mighty Beastly Forbiddable Unhinged Vicious Unstoppable Terrifying Intimidating Maniacal Engineer!", 1);
+			scr_text("And dont forget Humble!", 1);
+			scr_text("wow that sure has a ring to it!", 1);
+			scr_text("I'm gonna sign my notes off like that now!", 1);
+			scr_text("NYEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHEHE!!!!!!!!!!!!!!!!!!!!!", 1);
+					scr_text_shake(0, 150, 2);
+			scr_text("Set up the fight later");
+			break;
+			
+		case "npc engineer back_out":
+				scr_text("HAH!", 1);
+				scr_text("The intimidating maniacal engineer WINS AGAIN!", 1);
+				scr_text("And he didn't have to lay a FINGER", 1);
+				scr_text("i need to stop referring to myself in 3rd person...", 1);
+				scr_text("anyways... GET LOST!", 1);
+					scr_text_shake(11, 25, 2);
+				scr_text("NYEHEHEHEHEHEE!!!!!!!!!!!", 1);
+					scr_text_shake(0, 25, 2);
+			break;
+			
 				
 		//----- NOTES -----//
 		

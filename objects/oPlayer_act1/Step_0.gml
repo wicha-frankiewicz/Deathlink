@@ -1,5 +1,6 @@
 //TODO: add collision handling for moving platforms
 
+depth = -100;
 
 get_player_inputs();
 

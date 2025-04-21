@@ -14,9 +14,8 @@ y_end = y;
 // L, R, U, or D, default is D
 point_dir = "D";
 
-//laser in act 2 can only collide with walls
 collision_obj_1 = oWall_act2;
-collision_obj_2 = noone;
+collision_obj_2 = oPlayer_act2;
 
 collision_plyr = oPlayer_act2;
 

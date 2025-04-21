@@ -235,5 +235,51 @@ function scr_game_text(_text_id){
 			scr_text("It's a note");
 			scr_text("\"I hate these blue fucks... Don't touch them. Fly Over them if possible\"");
 			break;
+			
+		case "note - room 6 - 1st note":
+			scr_text("It's a note");
+			scr_text("\"If you're wondering how to get past the doom destoying laser, YOU CAN'T\"");
+			scr_text("\"NYEHEHEHEHEHEE!!!!!!!!!!!\"");
+				scr_text_shake(1, 25, 2);
+			scr_text("- the intimidating maniacal engineer");
+			break;
+			
+		case "note - room 6 - 2nd note":
+			scr_text("It's a note");
+			scr_text("\"Oh... You got past the laser\"");
+			scr_text("\"WELL... the INTIMIDATING MANIACAL ENGINEER HAS MORE TRICK UP HS SLEEVE\"");
+			scr_text("\"NYEHEHEHEHEHEE!!!!!!!!!!!\"");
+				scr_text_shake(1, 25, 2);
+			scr_text("\"Did I just refer to myself in third person?\"");
+			scr_text("\"Whatever\"");
+			scr_text("\"Yours truly xx\"");
+			scr_text("- the intimidating maniacal engineer");
+			break;
+			
+		case "note - room 7 - 1st note": 
+			scr_text("It's a note");
+			scr_text("\"This one's clearly impossible\"");
+				scr_text_float(11, 17);
+			scr_text("\"NYEHEHEHEHEHEE!!!!!!!!!!!\"");
+				scr_text_shake(1, 25, 2);
+			scr_text("- the intimidating maniacal engineer");
+			break;
+			
+		case "note - room 7 - 2nd note":
+			scr_text("It's a note");
+			scr_text("\"Bruh\"");
+			scr_text("- the intimidating maniacal engineer");
+			break;
+			
+		case "note - room 8":
+			scr_text("It's a note");
+			scr_text("\"ALL that effort just for a dead end...\"");
+			scr_text("\"YOU'LL NEVER GET THORUGH NOW\"");
+			scr_text("\"NYEHEHEHEHEHEE!!!!!!!!!!!\"");
+				scr_text_shake(1, 25, 2);
+			scr_text("- the intimidating maniacal engineer");
+			break;
+			
+		
 	}
 }

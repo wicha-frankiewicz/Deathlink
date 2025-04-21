@@ -1,0 +1,1 @@
+text_id = "note - room 6 - 1st note";

@@ -24,12 +24,6 @@ switch (point_dir) {
 			x_end += 8;
 			
 		}
-		//check if the laser is squished in between a wall and ghost wall
-		//if so, the laser behaves slightly differently
-		
-		//note: i noly added this code for this case as it can only
-		//happen for 1 particular laser that sits on a wall 
-		//(which points right)
 		if instance_place(x_end, y_end, collision_obj_2) == noone {
 			while (place_meeting(x_end, y_end, collision_obj_1) && abs(x-x_end) < 1998) {
 				x_end -= 1;
@@ -45,6 +39,7 @@ switch (point_dir) {
 		y_end = y+3;
 		break;
 	case "U":
+	y_start += 1;
 		while (!place_meeting(x_end, y_end, collision_obj_1) && abs(y-y_end) < 2000) {
 			y_end -= 8;
 			
@@ -54,22 +49,39 @@ switch (point_dir) {
 		}
 		x_start = x-3;
 		x_end = x+3;
+		y_end -= 1;
 		break;
 	case "D":
-		/*
-		if place_meeting(x_end, y_end, collision_obj_1) {
-			y_end += 16;	
-		}
-		*/
-		while (!place_meeting(x_end, y_end, collision_obj_1) && abs(y-y_end) < 2000) {
-			y_end += 8;
+		if col == c_white {
+			while (!place_meeting(x_end, y_end, collision_obj_1) && !place_meeting(x_end, y_end, collision_obj_2) && abs(y-y_end) < 2000) {
+				y_end += 8;
 			
+			}
+			if instance_place(x_end, y_end, collision_obj_2) == noone && instance_place(x_end, y_end, collision_obj_2) == noone{
+				while (place_meeting(x_end, y_end, collision_obj_1) && abs(y-y_end) < 1998) {
+					y_end -= 1;
+				}
+			}
+			else {
+				while ((place_meeting(x_end, y_end, collision_obj_1) || place_meeting(x_end, y_end, collision_obj_2)) && abs(y-y_end) < 1998) {
+					y_end -= 1;
+				}
+				y_end += 2;
+			}
+		
+			x_start = x-3;
+			x_end = x+3;
 		}
-		while (place_meeting(x_end, y_end, collision_obj_1) && abs(y-y_end) < 1998) {
-			y_end -= 1;
+		else {
+			while (!place_meeting(x_end, y_end, collision_obj_1) && abs(x-x_end) < 2000) {
+				y_end += 8;
+			}
+			while (place_meeting(x_end, y_end, collision_obj_1) && abs(x-x_end) < 1998) {
+				y_end -= 1;
+			}
+			x_start = x-3;
+			x_end = x+3;
 		}
-		x_start = x-3;
-		x_end = x+3;
 		break;
 }
 

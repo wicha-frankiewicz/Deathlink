@@ -6,5 +6,10 @@ if collision_obj.object_index == oLaser_act2 {
 	collision_obj.y = collision_obj.y_temp;
 }
 
-x = spawn_x;
-y = spawn_y;
+if collision_obj.object_index == oLaser_act2 && collision_obj.col == c_white {
+	//do nothing to the player
+}
+else {
+	x = spawn_x;
+	y = spawn_y;
+}

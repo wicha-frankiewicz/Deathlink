@@ -12,8 +12,8 @@ function init_globals_act_2(){
 		global.npc_helper_init = false;
 		global.npc_helper_hostile = false;
 		
-		global.npc_helicopter_init = true;
-		global.npc_helicopter_mentioned_engineer = true;
+		global.npc_helicopter_init = false;
+		global.npc_helicopter_mentioned_engineer = false;
 		global.npc_helicopter_propellor_found = false;
 		global.npc_helicopter_quest_complete = false;
 		
@@ -29,5 +29,12 @@ function init_globals_act_2(){
 		//--- global var for cutscene ---//
 								
 		global.cutscene = false;
+		
+		//--- global vars for portals ---//
+		
+		global.west_portal_activated = false;
+		global.north_portal_activated = false;
+		global.east_portal_activated = false;
+		global.portals_activated = 0;
 	}
 }

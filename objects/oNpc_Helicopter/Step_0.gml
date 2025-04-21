@@ -5,7 +5,9 @@
 event_inherited();
 
 //sprite speaking
-if instance_exists(oTextbox) {
+show_debug_message(oPlayer_act2.interacting_with);
+show_debug_message(text_id);
+if instance_exists(oTextbox) && (oPlayer_act2.interacting_with == "npc helicopter" || oPlayer_act2.interacting_with == "npc helicopter init") {
 	if oTextbox.draw_char != string_length(oTextbox.text[oTextbox.page]) {
 		sprite_index = sNpcHelicopter_Speaking;
 	}

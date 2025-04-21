@@ -363,6 +363,87 @@ function scr_game_text(_text_id){
 			scr_text("- the intimidating maniacal engineer");
 			break;
 			
+		//--- PORTALS ---//
+		
+		case "portal activate":
+			scr_text("Portal has been activated");
+			oPortal.text_id = "portal";
+			oPortal.sprite_index = sPortalActivated;
+			switch (oPortal.dir) {
+				case "east":
+					global.east_portal_activated = true;
+					break;
+				case "west":
+					global.west_portal_activated = true;
+					break;
+				case "north":
+					global.north_portal_activated = true;
+					break;
+			}
+			global.portals_activated++;
+			break;
+			
+		case "portal":
+			if global.portals_activated <= 1 {
+				scr_text("There are no activated portals to travel to")	
+			}
+			else {
+				scr_text("Where are you heading?");
+				switch (oPortal.dir) {
+					case "east":
+						if global.north_portal_activated {
+							scr_option("north portal", "portal head north");
+						}
+						if global.west_portal_activated {
+							scr_option("west portal", "portal head west");
+						}
+						scr_option("nevermind", "portal cancel");
+						break;
+					case "west":
+						if global.north_portal_activated {
+							scr_option("north portal", "portal head north");
+						}
+						if global.east_portal_activated {
+							scr_option("east portal", "portal head east");
+						}
+						scr_option("nevermind", "portal cancel");
+						break;
+					case "north":
+						if global.east_portal_activated {
+							scr_option("east portal", "portal head east");
+						}
+						if global.west_portal_activated {
+							scr_option("west portal", "portal head west");
+						}
+						scr_option("nevermind", "portal cancel");
+						break;
+				}
+				
+			}
+			break;
+			
+		case "portal head north":
+			scr_text("north portal not added yet");
+			break;
+				
+		case "portal head west":
+			room_goto(rAct_2_room_5);
+			oPlayer_act2.x = 360;
+			oPlayer_act2.y = 160;
+			break;
+			
+		case "portal head east":
+			room_goto(rAct_2_room_9);
+			oPlayer_act2.x = 928;
+			oPlayer_act2.y = 160;
+			break;
+			
+		case "portal cancel":
+			if instance_exists(oTextbox) {
+				instance_destroy(oTextbox);
+			}
+			break;
+			
 		
 	}
 }

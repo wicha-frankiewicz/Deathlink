@@ -3,12 +3,14 @@ function scr_game_cutscenes(cutscene_id, barrier_instance){
 	switch(cutscene_id){
 		case "cutscene engineer init":
 			global.cutscene = true;
+			oPlayer_act2.interacting_with = oNpc_Engineer.text_id;
 			if barrier_instance.cutscene_frames == 0 {
 				oNpc_Engineer.sprite_index = sNpcEngineer_Walking
 				scr_move_object(-5, 0, 90, oNpc_Engineer);
 			}
 			if barrier_instance.cutscene_frames == 90 {
 				oNpc_Engineer.sprite_index = sNpcEngineer
+				oPlayer_act2.interacting_with = oNpc_Engineer.text_id;
 				create_textbox(oNpc_Engineer.text_id);
 			}
 			

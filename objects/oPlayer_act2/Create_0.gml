@@ -16,3 +16,5 @@ spawn_y = y;
 
 //to prevent a crash on entering act 2
 spaceKeyPressed = 0;
+
+interacting_with = "";

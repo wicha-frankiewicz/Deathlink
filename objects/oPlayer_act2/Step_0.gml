@@ -63,3 +63,7 @@ else if place_meeting(x, y + y_vel, oNpcTemplate) {
 
 x += x_vel;
 y += y_vel;
+
+if !instance_exists(oTextbox) {
+	interacting_with = noone;	
+}

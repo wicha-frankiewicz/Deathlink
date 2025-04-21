@@ -2,7 +2,7 @@
 
 switch (sprite_index) {
 	case sNpcEngineer:
-		if instance_exists(oTextbox) {
+		if instance_exists(oTextbox) && oPlayer_act2.interacting_with == text_id {
 			if oTextbox.draw_char != string_length(oTextbox.text[oTextbox.page]) {
 				animation_frame++;
 				if (animation_frame % 10) == 0 {

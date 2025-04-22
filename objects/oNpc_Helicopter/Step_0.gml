@@ -5,18 +5,33 @@
 event_inherited();
 
 //sprite speaking
-show_debug_message(oPlayer_act2.interacting_with);
-show_debug_message(text_id);
-if instance_exists(oTextbox) && (oPlayer_act2.interacting_with == "npc helicopter" || oPlayer_act2.interacting_with == "npc helicopter init") {
+//show_debug_message(oPlayer_act2.interacting_with);
+//show_debug_message(text_id);
+if instance_exists(oTextbox) && (oPlayer_act2.interacting_with == "npc helicopter" || oPlayer_act2.interacting_with == "npc helicopter init" || oPlayer_act2.interacting_with == "npc helicopter quest complete" || oPlayer_act2.interacting_with == "npc helicopter finish quest"){
 	if oTextbox.draw_char != string_length(oTextbox.text[oTextbox.page]) {
-		sprite_index = sNpcHelicopter_Speaking;
+		if !global.npc_helicopter_quest_complete {
+			sprite_index = sNpcHelicopter_Speaking;
+		}
+		else {
+			sprite_index = sNpcHelicopter_Propellor_Speaking;
+		}
 	}
 	else {
-		sprite_index = sNpcHelicopter;
+		if !global.npc_helicopter_quest_complete {
+			sprite_index = sNpcHelicopter;
+		}
+		else {
+			sprite_index = sNpcHelicopter_Propellor;
+		}
 	}
 }
 else {
-	sprite_index = sNpcHelicopter;	
+	if !global.npc_helicopter_quest_complete {
+			sprite_index = sNpcHelicopter;
+		}
+		else {
+			sprite_index = sNpcHelicopter_Propellor;
+		}
 }
 
 //flipping the sprite to face the player

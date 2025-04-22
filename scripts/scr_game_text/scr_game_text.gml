@@ -278,6 +278,29 @@ function scr_game_text(_text_id){
 				scr_option("All Good!", "npc helicopter - good luck");
 				break;
 				
+			case "npc helicopter finish quest":
+				scr_text("Hello again!", 1);
+				scr_text("Any progress?", 1);
+				
+				scr_option("I have the propellor", "npc helicopter return propellor");
+				break;
+				
+			case "npc helicopter return propellor":
+				oNpc_Helicopter.text_id = "npc helicopter quest complete";
+				global.npc_helicopter_quest_complete = true;
+				global.npc_helicopter_propellor_found = false;
+				
+				scr_text("THANK YOU SO MUCH!", 1);
+				scr_text("I really thought that I would die out here...", 1);
+				scr_text("I don't know how to repay you...", 1);
+				scr_text("If you are in desperate need for help I'll try my best to jump in!!", 1);
+				break;
+				
+			case "npc helicopter quest complete":
+				scr_text("Thank you again!", 1);
+				scr_text("If you are in desperate need for help I'll try my best to jump in!!", 1);
+				break;
+				
 		//----- ENGINEER -----//
 		
 		case "npc engineer init":

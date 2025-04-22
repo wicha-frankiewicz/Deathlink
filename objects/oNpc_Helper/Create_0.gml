@@ -19,9 +19,20 @@ if global.npc_helper_hostile {
 else if !global.npc_helper_init {
 	text_id = "npc helper init";
 }
-else {
-	text_id = "npc helper";
+else if global.npc_helper_killed {
+	text_id = "npc helper dead";
 }
+else {
+	text_id = "npc helper";	
+}
+
+if text_id == "npc dead" {
+	sprite_index = noone;
+	mask_index = -1;
+}
+
+image_instance_xscale = image_xscale;
+image_instance_yscale = image_yscale;
 
 
 

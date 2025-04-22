@@ -7,4 +7,10 @@ image_index = base_image_index + image_index_offset;
 
 //show_debug_message(image_index_offset);
 
-draw_self();
+if text_id == "npc helper dead" {
+	draw_sprite_ext(sNpcHelper_Popped, image_index, x, y, image_instance_xscale, image_instance_yscale, 0, c_white, 1);
+	move_type = 0;
+}
+else {
+	draw_self();
+}

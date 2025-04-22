@@ -157,6 +157,7 @@
     {"id":{"name":"sNpcEngineer","path":"sprites/sNpcEngineer/sNpcEngineer.yy",},},
     {"id":{"name":"sNpcHelicopter_Speaking","path":"sprites/sNpcHelicopter_Speaking/sNpcHelicopter_Speaking.yy",},},
     {"id":{"name":"sNpcHelicopter","path":"sprites/sNpcHelicopter/sNpcHelicopter.yy",},},
+    {"id":{"name":"sNpcHelper_Popped","path":"sprites/sNpcHelper_Popped/sNpcHelper_Popped.yy",},},
     {"id":{"name":"sNpcHelper","path":"sprites/sNpcHelper/sNpcHelper.yy",},},
     {"id":{"name":"sPixel","path":"sprites/sPixel/sPixel.yy",},},
     {"id":{"name":"sPlayer_Hp","path":"sprites/sPlayer_Hp/sPlayer_Hp.yy",},},

@@ -125,15 +125,35 @@ function scr_game_text(_text_id){
 					break;
 					
 			case "npc helper":
-				scr_text("Hi! How can I help?", 1);
+				var options = 0;
+				if global.npc_helicopter_propellor_found && !global.npc_helicopter_quest_complete{
+						scr_text("Hi! I see you found the propellor!", 1);
+							scr_text_colour(24, 32, c_yellow, c_yellow, c_yellow, c_yellow);
+						scr_text("How can I help?", 1);
+				}
+				else {
+					scr_text("Hi! How can I help?", 1);
+				}
 				if global.kills > 0 {
 					scr_option("got any tips?", "npc helper next_2");
+					options++;
 					scr_option("Nevermind", "npc helper next_2");
+					options++;
+					scr_option("pop", "npc helper kill");
+							scr_option_colour(options, c_red);
+							scr_option_shake(options, 1);
 				}
 				else {
 					scr_option("got any tips?", "npc helper tips");
+					options++;
 					if global.npc_helicopter_mentioned_engineer {
 							scr_option("Where is the engineer?", "npc helper - engineer");
+							options++;
+					}
+					if global.npc_helicopter_propellor_found && !global.npc_helicopter_quest_complete {
+						scr_option("pop", "npc helper kill");
+							scr_option_colour(options, c_red);
+							scr_option_shake(options, 1);
 					}
 					scr_option("nevermind", "npc helper finish");
 				}
@@ -182,6 +202,23 @@ function scr_game_text(_text_id){
 			case "npc helper finish":
 				scr_text("No problem!", 1);
 				break;
+				
+			case "npc helper kill":
+				global.kills++;
+				global.npc_helper_killed = true;
+				if instance_exists(oTextbox) {
+					instance_destroy(oTextbox);
+					oNpc_Helper.text_id = "npc helper dead";
+				}
+				break;
+				
+			case "npc helper dead":
+				scr_text("Its what is left of the balloon");
+				scr_text(global.kill_feeling[global.kills]);
+					scr_text_colour(0, 100, c_red, c_red, c_red, c_red);
+				
+				break;
+			
 				
 		// ----- HELICOPTER NPC ----- //
 				

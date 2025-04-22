@@ -11,8 +11,8 @@
   "name":"oNpc_Engineer_Boss",
   "overriddenProperties":[],
   "parent":{
-    "name":"Npc's",
-    "path":"folders/Objects/Act II Objects/Npc's.yy",
+    "name":"Bossfight",
+    "path":"folders/Objects/Act II Objects/Bossfight.yy",
   },
   "parentObjectId":{
     "name":"oNpc_Engineer",

@@ -1,4 +1,6 @@
-get_player_inputs();
+if oPlayer_act2.hp > 0 {
+	get_player_inputs();
+}
 
 if instance_exists(oPlayer_act2) {
 	x = oPlayer_act2.x;

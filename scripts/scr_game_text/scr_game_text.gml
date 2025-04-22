@@ -325,6 +325,45 @@ function scr_game_text(_text_id){
 					scr_text_shake(0, 25, 2);
 			break;
 			
+		case "npc engineer defeated":
+			global.npc_helicopter_propellor_found = true;
+			scr_text("I guess you defeated me...", 1);
+			scr_text("I may be a twat, but I keep my promises... Heres the propellor", 1);
+				scr_text_colour(53, 70, c_yellow, c_yellow, c_yellow, c_yellow);
+			scr_text("You acquired the propellor");
+				scr_text_colour(17, 30, c_yellow, c_yellow, c_yellow, c_yellow);
+			scr_text("Now leave me alone", 1);
+				scr_text_shake(0, 40, 1);
+			
+			scr_option("Thank you!", "npc engineer bye");
+			scr_option("I'm not done with you", "npc engineer kill");
+				scr_option_colour(1, c_red);
+				scr_option_shake(1, 1);
+			break;
+			
+		case "npc engineer bye":
+			oNpc_Engineer.text_id = "npc engineer finished";
+			scr_text("Whatever...", 1);
+			break;
+			
+		case "npc engineer kill":
+			if instance_exists(oTextbox) {
+				instance_destroy(oTextbox);	
+			}
+			var transition = instance_create_depth(0, 0, -999, oSceneTransition);
+			transition.destination_room = rAct_2_arena;
+			
+		case "npc engineer dead":
+			scr_text("It's not breathing");
+			scr_text(global.kill_feeling[global.kills]);
+				scr_text_colour(0, 100, c_red, c_red, c_red, c_red);
+			break;
+			
+		case "npc engineer finished":
+			scr_text("Leave me alone...", 1);
+				scr_text_shake(0, 30, 1);
+			break;
+			
 				
 		//----- NOTES -----//
 		

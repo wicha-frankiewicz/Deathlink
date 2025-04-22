@@ -47,15 +47,19 @@ if place_meeting(x, y + y_vel, oWall_act2) {
 	y_vel = 0;
 }
 
-x += x_vel;
-y += y_vel;
+if hp > 0 {
+	x += x_vel;
+	y += y_vel;
+}
 
 if !instance_exists(oTextbox) {
 	interacting_with = "";	
 }
 
 if invincibility_timer > 0 {
-	invincibility_timer--;
+	if hp > 0 {
+		invincibility_timer--;
+	}
 	
 	//make the player flash during invincibility
 	if invincibility_timer % 10 == 0 {
@@ -69,4 +73,16 @@ else {
 	image_alpha = 1;
 }
 
-//show_debug_message(hp);
+
+if hp == 0 && !instance_exists(oSceneTransition){
+	global.npc_engineer_fighting = false;
+	var transition = instance_create_depth(0, 0, -999, oSceneTransition);
+	transition.destination_room = rAct_2_room_9;
+}
+
+if instance_exists(oSceneTransition) {
+	if oSceneTransition.alpha == 1 {
+		oPlayer_act2.x = 720;
+		oPlayer_act2.y = 360;
+	}
+}	

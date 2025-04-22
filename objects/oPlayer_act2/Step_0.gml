@@ -1,3 +1,10 @@
+if room = rAct_2_arena {
+	visible = false;	
+}
+else {
+	visible = true;	
+}
+
 get_player_inputs();
 
 if shiftKeyPressed {
@@ -7,7 +14,7 @@ else {
 	move_spd = 5;	
 }
 
-if !instance_exists(oTextbox) && !global.cutscene {
+if !instance_exists(oTextbox) && !global.cutscene && !instance_exists(oSceneTransition) {
 	x_dir = rightKey - leftKey;
 	y_dir = downKey - upKey;
 }

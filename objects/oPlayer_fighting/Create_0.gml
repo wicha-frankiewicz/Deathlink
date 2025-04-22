@@ -4,8 +4,11 @@
 // Inherit the parent event
 event_inherited();
 
-hp = 4;
+hp = 5;
 
 invincibility_timer = 0;
 invincibility_frames = 90;
+
+
+
 

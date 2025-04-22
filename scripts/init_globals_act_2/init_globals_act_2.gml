@@ -19,6 +19,8 @@ function init_globals_act_2(){
 		
 		global.npc_engineer_init = true;
 		global.npc_engineer_fighting = false;
+		global.npc_engineer_fight_won = false;
+		global.npc_engineer_killed = false;
 		
 		//--- global vars for kills ---//
 		

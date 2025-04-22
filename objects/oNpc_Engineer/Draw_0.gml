@@ -2,7 +2,7 @@
 
 switch (sprite_index) {
 	case sNpcEngineer:
-		if instance_exists(oTextbox) && oPlayer_act2.interacting_with == text_id {
+		if instance_exists(oTextbox) && oPlayer_act2.interacting_with == text_id && oTextbox.text[oTextbox.page] != "You acquired the propellor" {
 			if oTextbox.draw_char != string_length(oTextbox.text[oTextbox.page]) {
 				animation_frame++;
 				if (animation_frame % 10) == 0 {
@@ -30,12 +30,17 @@ switch (sprite_index) {
 		}
 		break;
 		
+		
 }
 
 
 
-
-draw_self();
+if text_id == "npc engineer dead" {
+	draw_sprite_ext(sNpcEngineer_Dead, image_index, x, y, instance_image_xscale, instance_image_yscale, 0, c_white, 1);	
+}
+else {
+	draw_self();
+}
 
 
 

@@ -301,6 +301,13 @@ function scr_game_text(_text_id){
 				scr_text("If you are in desperate need for help I'll try my best to jump in!!", 1);
 				break;
 				
+			case "npc helicopter dead":
+				scr_text("It's dead in a pool of acid... or is it blood?");
+				scr_text(global.kill_feeling[global.kills]);
+					scr_text_colour(0, 100, c_red, c_red, c_red, c_red);
+				break;
+				
+				
 		//----- ENGINEER -----//
 		
 		case "npc engineer init":
@@ -482,6 +489,18 @@ function scr_game_text(_text_id){
 			scr_text("- the intimidating maniacal engineer");
 			break;
 			
+		case "note space":
+			scr_text("It's a note");
+			scr_text("\"Did you know you can press space to interact with things?\"");
+			scr_text("The note was very helpful");
+			break;
+			
+		case "note sprint":
+			scr_text("It's a note");
+			scr_text("\"You can also sprint, even in combat!!! You just need to\"");
+			scr_text("The rest of the note is illegible");
+			break;
+			
 		//--- PORTALS ---//
 		
 		case "portal activate":
@@ -542,7 +561,9 @@ function scr_game_text(_text_id){
 			break;
 			
 		case "portal head north":
-			scr_text("north portal not added yet");
+			room_goto(rAct_2_room_10);
+			oPlayer_act2.x = 640;
+			oPlayer_act2.y = 160;
 			break;
 				
 		case "portal head west":
@@ -562,6 +583,29 @@ function scr_game_text(_text_id){
 				instance_destroy(oTextbox);
 			}
 			break;
+			
+		// ----- ACID POOL ----- //
+		case "acid pool":
+			scr_text("Its a pool of acid");
+			if global.npc_helicopter_propellor_found {
+				scr_option("Release the propellor", "acid pool kill helicopter");
+					scr_option_colour(0, c_red);
+				scr_option("Do not", "acid pool back out");
+			}
+			break;
+			
+		case "acid pool kill helicopter":
+			global.kills++;
+			global.npc_helicopter_killed = true;
+			global.npc_helicopter_propellor_found = false;
+			scr_text("You hear faint screaming coming from the east");
+			scr_text_colour(0, 100, c_red, c_red, c_red, c_red);
+			break;
+			
+		case "acid pool back out":
+			if instance_exists(oTextbox) {
+				instance_destroy(oTextbox);	
+			}
 			
 		
 	}

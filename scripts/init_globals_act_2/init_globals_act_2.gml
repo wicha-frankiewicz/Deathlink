@@ -17,6 +17,7 @@ function init_globals_act_2(){
 		global.npc_helicopter_mentioned_engineer = false;
 		global.npc_helicopter_propellor_found = true;
 		global.npc_helicopter_quest_complete = false;
+		global.npc_helicopter_killed = false;
 		
 		global.npc_engineer_init = true;
 		global.npc_engineer_fighting = false;
@@ -28,7 +29,7 @@ function init_globals_act_2(){
 		global.kills = 0;
 		
 		global.kill_feeling = ["", "you feel sick", "you feel your heart pumping faster", 
-								"you feel ecstacy", "you feel proud", "It's nothing special"];
+								"you feel proud", "It's nothing special"];
 								
 		//--- global var for cutscene ---//
 								

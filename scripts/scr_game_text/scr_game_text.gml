@@ -607,6 +607,35 @@ function scr_game_text(_text_id){
 				instance_destroy(oTextbox);	
 			}
 			
+		// ----- BED ----- //
+		
+		case "bed":
+			scr_text("Go to bed?");
+			
+			scr_option("Yes", "bed confirm");
+			scr_option("No", "bed exit");
+			break;
+		
+		case "bed confirm":
+			scr_text("Are you sure? Act II will end");
+				scr_text_colour(0, 50, c_red, c_red, c_red, c_red);
+				
+			scr_option("Yes", "bed finish act II");
+			scr_option("No", "bed exit");
+			break;
+			
+		case "bed exit":
+			if instance_exists(oTextbox) {
+					instance_destroy(oTextbox);
+			}
+			
+		case "bed finish act II":
+			if instance_exists(oTextbox) {
+				instance_destroy(oTextbox);
+			}
+			room_goto(rAct_3_init);
+			break;
+			
 		
 	}
 }

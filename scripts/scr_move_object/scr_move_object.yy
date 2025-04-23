@@ -6,7 +6,7 @@
   "name":"scr_move_object",
   "parent":{
     "name":"Cutscene Scripts",
-    "path":"folders/Scripts/Act II scripts/Cutscene Scripts.yy",
+    "path":"folders/Scripts/Act II Scripts/Cutscene Scripts.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

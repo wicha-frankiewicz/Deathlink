@@ -4,8 +4,12 @@ event_inherited();
 
 text_id = "hospital bed";
 
-if global.kills == 4 || global.npc_helicopter_killed {
+if global.ending == "genocide" || global.npc_helicopter_killed {
 	sprite_index = sHospitalBed_Helicopter_Killed;
 	text_id = "hospital bed helicopter killed";
+}
+else if global.ending == "ignorance is bliss" {
+	sprite_index = sHospitalBed_Helicopter_Sleeping;
+	text_id = "hospital bed sleeping";
 }
 

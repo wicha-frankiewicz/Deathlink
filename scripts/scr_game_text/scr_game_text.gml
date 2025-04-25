@@ -674,7 +674,7 @@ function scr_game_text(_text_id){
 			}
 			break;
 			
-		case "hostpital bed sleep":
+		case "hospital bed sleep":
 			if instance_exists(oTextbox) {
 				instance_destroy(oTextbox);	
 			}
@@ -684,7 +684,6 @@ function scr_game_text(_text_id){
 		case "empty bed":
 			scr_text("A bed");
 			scr_text("It's empty");
-				scr_text_colour(0, 20, c_red, c_red, c_red, c_red);
 			break;
 			
 		case "hospital bed engineer killed":
@@ -697,6 +696,11 @@ function scr_game_text(_text_id){
 			scr_text("A bed");
 			scr_text("It has a green stain");
 				scr_text_colour(0, 20, c_red, c_red, c_red, c_red);
+			break;
+			
+		case "hospital bed sleeping":
+			scr_text("zzzzzzzz");
+			scr_text_float(0, 10);
 			break;
 			
 			
@@ -724,6 +728,12 @@ function scr_game_text(_text_id){
 			}
 			break;
 			
+		case "jump barrier ignorance":
+			scr_text("A ledge");
+			scr_text("They should probably put some railings here");
+			scr_text("Someone might jump");
+			break;
+			
 		// --- RADIO --- //
 		
 		case "radio genocide":
@@ -731,12 +741,6 @@ function scr_game_text(_text_id){
 			
 			scr_option("Yes", "radio genocide turn on");
 			scr_option("No", "radio genocide cancel");
-			break;
-			
-		case "radio genocide cancel":
-			if instance_exists(oTextbox) {
-				instance_destroy(oTextbox);	
-			}
 			break;
 			
 		case "radio genocide turn on":
@@ -756,6 +760,23 @@ function scr_game_text(_text_id){
 		case "radio genocide turn off":
 			scr_text("It won't turn off");
 				scr_text_colour(0, 20, c_red, c_red, c_red, c_red);
+			break;
+			
+		case "radio ignorance":
+			scr_text("Turn on the radio?");
+			
+			scr_option("Yes", "radio ignorance turn on");
+			scr_option("No", "radio cancel");
+			break;
+			
+		case "radio ignorance turn on":
+			scr_text("Everyone is sleeping... maybe not");
+			break;
+			
+		case "radio cancel":
+			if instance_exists(oTextbox) {
+				instance_destroy(oTextbox);	
+			}
 			break;
 			
 		// --- SUICIDE NOTE --- //
@@ -786,6 +807,11 @@ function scr_game_text(_text_id){
 			else {
 				scr_text("There is nothing here");	
 			}
+			break;
+			
+		case "suicide note too dark to read":
+			scr_text("It's a note");
+			scr_text("It's too dark to see what it says");
 			break;
 			
 			

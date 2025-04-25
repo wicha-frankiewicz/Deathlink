@@ -15,6 +15,10 @@ switch room {
 			audio_play_sound(sndRadioStatic, 1, true, 0.5);	
 		}
 		break;
+		
+	case rAct_3_ignorance_room_1:
+		text_id = "radio ignorance";
+		break;
 }
 
 

@@ -13,20 +13,20 @@ function init_globals_act_2(){
 		global.npc_helper_hostile = false;
 		global.npc_helper_killed = false;
 		
-		global.npc_helicopter_init = true;
+		global.npc_helicopter_init = false;
 		global.npc_helicopter_mentioned_engineer = false;
 		global.npc_helicopter_propellor_found = false;
 		global.npc_helicopter_quest_complete = false;
 		global.npc_helicopter_killed = false;
 		
-		global.npc_engineer_init = true;
+		global.npc_engineer_init = false;
 		global.npc_engineer_fighting = false;
 		global.npc_engineer_fight_won = false;
 		global.npc_engineer_killed = false;
 		
 		//--- global vars for kills ---//
 		
-		global.kills = 4;
+		global.kills = 0;
 		
 		global.kill_feeling = ["", "you feel sick", "you feel your heart pumping faster", 
 								"you feel proud", "It's nothing special"];

@@ -81,6 +81,7 @@ function scr_game_cutscenes(cutscene_id, barrier_instance){
 				}
 				
 				if barrier_instance.cutscene_frames == 75 {
+					oPlayer_act2.interacting_with = "npc helicopter hero ending";
 					create_textbox("hero ending spawn helicopter");
 					
 					global.cutscene = false;
@@ -107,6 +108,7 @@ function scr_game_cutscenes(cutscene_id, barrier_instance){
 				}
 				
 				if barrier_instance.cutscene_frames == 35 {
+					oPlayer_act2.interacting_with = "npc engineer hero ending";
 					create_textbox("hero ending spawn engineer");
 					
 					global.cutscene = false;
@@ -140,6 +142,30 @@ function scr_game_cutscenes(cutscene_id, barrier_instance){
 				
 				barrier_instance.cutscene_frames++;
 			}
+			break;
+			
+		case "cutscene freedom ending":
+			
+			
+			if barrier_instance.cutscene_frames == 0 {
+				global.cutscene = true;
+				oNpc_Helicopter.image_xscale = oNpc_Helicopter.instance_image_xscale;
+				scr_move_object(3, 0, 600, oNpc_Helicopter);
+			}
+			
+			if barrier_instance.cutscene_frames == 300 {
+					
+					var inst = instance_create_depth(0, 0, -999, oSceneTransition);
+					inst.destination_room = rTitlescreen;
+				}
+			
+			oPlayer_act2.x = oNpc_Helicopter.x + 32;
+			oPlayer_act2.y = oNpc_Helicopter.y - 40;
+			
+			barrier_instance.x = oPlayer_act2.x;
+			barrier_instance.y = oPlayer_act2.y;
+			
+			barrier_instance.cutscene_frames++;
 			break;
 		
 	}

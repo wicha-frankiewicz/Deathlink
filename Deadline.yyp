@@ -148,6 +148,8 @@
     {"id":{"name":"rAct_2_room_7","path":"rooms/rAct_2_room_7/rAct_2_room_7.yy",},},
     {"id":{"name":"rAct_2_room_8","path":"rooms/rAct_2_room_8/rAct_2_room_8.yy",},},
     {"id":{"name":"rAct_2_room_9","path":"rooms/rAct_2_room_9/rAct_2_room_9.yy",},},
+    {"id":{"name":"rAct_3_freedom_room_1","path":"rooms/rAct_3_freedom_room_1/rAct_3_freedom_room_1.yy",},},
+    {"id":{"name":"rAct_3_freedom_room_2","path":"rooms/rAct_3_freedom_room_2/rAct_3_freedom_room_2.yy",},},
     {"id":{"name":"rAct_3_genocide_room_1","path":"rooms/rAct_3_genocide_room_1/rAct_3_genocide_room_1.yy",},},
     {"id":{"name":"rAct_3_genocide_room_2","path":"rooms/rAct_3_genocide_room_2/rAct_3_genocide_room_2.yy",},},
     {"id":{"name":"rAct_3_hero_room_1","path":"rooms/rAct_3_hero_room_1/rAct_3_hero_room_1.yy",},},
@@ -264,6 +266,8 @@
     {"roomId":{"name":"rAct_3_suicide_room_2","path":"rooms/rAct_3_suicide_room_2/rAct_3_suicide_room_2.yy",},},
     {"roomId":{"name":"rAct_3_hero_room_1","path":"rooms/rAct_3_hero_room_1/rAct_3_hero_room_1.yy",},},
     {"roomId":{"name":"rAct_3_hero_room_2","path":"rooms/rAct_3_hero_room_2/rAct_3_hero_room_2.yy",},},
+    {"roomId":{"name":"rAct_3_freedom_room_1","path":"rooms/rAct_3_freedom_room_1/rAct_3_freedom_room_1.yy",},},
+    {"roomId":{"name":"rAct_3_freedom_room_2","path":"rooms/rAct_3_freedom_room_2/rAct_3_freedom_room_2.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

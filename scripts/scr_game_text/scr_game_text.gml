@@ -748,6 +748,7 @@ function scr_game_text(_text_id){
 			scr_option("Do not", "jump barrier cancel");
 			break;
 			
+			
 		case "jump barrier cutscene":
 			var barrier = instance_create_depth(oPlayer_act2.x, oPlayer_act2.y, 0, oCutsceneBarrier);
 			barrier.cutscene_id = "cutscene hero ending";
@@ -771,6 +772,10 @@ function scr_game_text(_text_id){
 			scr_text("I actually wouldn't mind at all...", 1);
 			scr_text("...");
 			scr_text("That was a joke...", 1);
+			break;
+			
+		case "jump barrier freedom":
+			scr_text("It's a ledge");
 			break;
 		
 		// --- RADIO --- //
@@ -869,6 +874,52 @@ function scr_game_text(_text_id){
 			}
 			break;
 			
+		case "radio freedom":
+			scr_text("Turn on the radio?");
+			
+			scr_option("Yes", "radio freedom turn on");
+			scr_option("No", "radio cancel");
+			break;
+			
+		case "radio freedom turn on":
+			oRadio.text_id = "radio freedom on";
+			global.radio_on = true;
+			audio_play_sound(sndRadioSpeaking, 1, true, 0.5);
+			scr_text("Breaking news");
+			scr_text("A horrible tragedy has happened at the local hospital");
+			if global.npc_engineer_killed {
+				scr_text("An engineer has been killed in the hospital");
+			}
+			if global.npc_1_killed {
+				scr_text("A child was found to have comitted suicide on the same night");
+			}
+			if global.npc_helper_killed {
+				scr_text("And worst of all, a balloon was popped on that night...");
+				scr_text("That baloon had a wife and kids...");
+			}
+			scr_text("The individual thought to be responsible is you");
+				scr_text_colour(44, 50, c_red, c_red, c_red, c_red);
+				scr_text_shake(44, 50, 3);
+			scr_text("The police are coming");
+				scr_text_colour(0, 30, c_red, c_red, c_red, c_red);
+			break;
+			
+		case "radio freedom on":
+			scr_text("Turn off the radio");
+			
+			scr_option("Yes", "radio freedom turn off");
+			scr_option("No", "radio cancel");
+			break;
+			
+		case "radio freedom turn off":
+			oRadio.text_id = "radio freedom";
+			global.radio_on = false;
+			audio_stop_sound(sndRadioSpeaking);
+			if instance_exists(oTextbox) {
+				instance_destroy(oTextbox);	
+			}
+			break;
+			
 		case "radio cancel":
 			if instance_exists(oTextbox) {
 				instance_destroy(oTextbox);	
@@ -894,6 +945,16 @@ function scr_game_text(_text_id){
 				scr_text("\"Even my best friend told me my life was worthless...\"");
 				scr_text("You don't want to read the note anymore");
 			}
+			break;
+			
+		case "suicide note neglected":
+			scr_text("It's a note");
+			scr_text("\"If you're reading this, I'm probably dead...\"");
+			scr_text("\"I've been struggling a lot for a long time and\"");
+			scr_text("\"No one seems to care\"");
+			scr_text("\"I was crying in the middle of a room and my best friend just walked past me\"");
+			scr_text("\"He didn't ask if I was ok, he didn't even look me in the eye\"");
+			scr_text("You don't want to read the note anymore");
 			break;
 			
 		case "suicide note read":
@@ -943,11 +1004,40 @@ function scr_game_text(_text_id){
 			scr_text("But I'm sorry", 1);
 			break;
 			
+		case "npc engineer freedom":
+			scr_text("Looks like the cops are after you");
+			scr_text("You're COOKED");
+			scr_text("NYEHEHEHEHEHEE!!!!!!!!!!!", 1);
+					scr_text_shake(0, 25, 2);
+			break;
+			
 		// --- HELICOPTER --- //
 		case "npc helicopter hero":
 			scr_text("Thanks again for the help bbg", 1);
 			break;
 			
+		case "npc helicopter freedom":
+			scr_text("Looks like you need some help", 1);
+			scr_text("Hop on! I do owe you after all...", 1);
+			
+			scr_option("Hop on", "freedom ending cutscene");
+			scr_option("Not yet", "npc helicopter cancel");
+			break;
+			
+		case "npc helicopter cancel":
+			if instance_exists(oTextbox) {
+				instance_destroy(oTextbox);	
+			}
+			break;
+			
+		case "freedom ending cutscene":
+			if instance_exists(oTextbox) {
+					instance_destroy(oTextbox);	
+			}
+			var barrier_freedom = instance_create_depth(oPlayer_act2.x, oPlayer_act2.y, 0, oCutsceneBarrier);
+			barrier_freedom.cutscene_id = "cutscene freedom ending";
+			break;
+		
 			
 		
 	}

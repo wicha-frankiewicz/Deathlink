@@ -46,6 +46,19 @@ switch room {
 		}
 		break;
 		
+	case rAct_3_freedom_room_1:
+		if global.radio_on && global.ending == "freedom" {
+	 		text_id = "radio freedom on";
+		}
+		else {
+			text_id = "radio freedom";
+		}
+		
+		if text_id == "radio freedom on" {
+			audio_play_sound(sndRadioSpeaking, 1, true, 0.5);	
+		}
+		break;
+		
 	
 }
 

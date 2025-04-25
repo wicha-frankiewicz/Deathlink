@@ -48,5 +48,8 @@ switch (global.ending) {
 	case "hero":
 		room_goto(rAct_3_hero_room_1);
 		break;
+	case "freedom":
+		room_goto(rAct_3_freedom_room_1);
+		break;
 }
 

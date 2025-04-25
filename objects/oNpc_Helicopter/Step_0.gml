@@ -11,7 +11,7 @@ if text_id == "npc helicopter dead" {
 }
 else {
 
-	if instance_exists(oTextbox) && (oPlayer_act2.interacting_with == "npc helicopter" || oPlayer_act2.interacting_with == "npc helicopter init" || oPlayer_act2.interacting_with == "npc helicopter quest complete" || oPlayer_act2.interacting_with == "npc helicopter finish quest"){
+	if instance_exists(oTextbox) && (oPlayer_act2.interacting_with == "npc helicopter" || oPlayer_act2.interacting_with == "npc helicopter init" || oPlayer_act2.interacting_with == "npc helicopter quest complete" || oPlayer_act2.interacting_with == "npc helicopter finish quest" || oPlayer_act2.interacting_with == "npc helicopter hero ending"){
 		if oTextbox.draw_char != string_length(oTextbox.text[oTextbox.page]) {
 			if !global.npc_helicopter_quest_complete {
 				sprite_index = sNpcHelicopter_Speaking;

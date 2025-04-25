@@ -2,6 +2,8 @@
 // Inherit the parent event
 event_inherited();
 
+depth = 10;
+
 text_id = "";
 
 switch room {
@@ -21,6 +23,10 @@ switch room {
 		
 	case rAct_3_hero_room_2:
 		text_id = "jump barrier hero";
+		break;
+		
+	case rAct_3_freedom_room_2:
+		text_id = "jump barrier freedom";
 		break;
 }
 

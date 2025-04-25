@@ -14,7 +14,7 @@ instance_image_yscale = image_yscale;
 
 cutscene = false;
 
-if room != rAct_3_hero_room_1 {
+if room != rAct_3_hero_room_1  && room != rAct_3_hero_room_2 {
 	if !global.npc_engineer_init {
 		text_id = "npc engineer init"
 	}

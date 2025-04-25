@@ -19,6 +19,19 @@ switch room {
 	case rAct_3_ignorance_room_1:
 		text_id = "radio ignorance";
 		break;
+		
+	case rAct_3_suicide_room_1:
+		if global.radio_on && global.ending == "suicide" {
+	 		text_id = "radio suicide on";
+		}
+		else {
+			text_id = "radio suicide";
+		}
+		
+		if text_id == "radio suicide on" {
+			audio_play_sound(sndRadioSpeaking, 1, true, 0.5);	
+		}
+		break;
 }
 
 

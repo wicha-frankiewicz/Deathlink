@@ -4,6 +4,6 @@ function init_globals_act_1(){
 		
 		global.act_1_init = true;
 		
-		global.act_1_deathless = true;
+		global.act_1_deathless = false;
 	}
 }

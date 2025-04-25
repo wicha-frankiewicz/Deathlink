@@ -734,6 +734,13 @@ function scr_game_text(_text_id){
 			scr_text("Someone might jump");
 			break;
 			
+		case "jump barrier suicide":
+			scr_text("It's a long way down...");
+			
+			scr_option("Jump", "jump barrier jump");
+			scr_option("Do not", "jump barrier cancel");
+			break;
+			
 		// --- RADIO --- //
 		
 		case "radio genocide":
@@ -771,6 +778,31 @@ function scr_game_text(_text_id){
 			
 		case "radio ignorance turn on":
 			scr_text("Everyone is sleeping... maybe not");
+			break;
+			
+		case "radio suicide":
+			scr_text("Turn on the radio?");
+			
+			scr_option("Yes", "radio suicide turn on");
+			scr_option("No", "radio cancel");
+			break;
+			
+		case "radio suicide turn on":
+			oRadio.text_id = "radio suicide on";
+			global.radio_on = true;
+			audio_play_sound(sndRadioSpeaking, 1, true, 0.5);
+			scr_text("Breaking News: ");
+			scr_text("You are fucking worthless");
+				scr_text_colour(0, 40, c_red, c_red, c_red, c_red);
+			scr_text("No one loves you ");
+				scr_text_colour(0, 40, c_red, c_red, c_red, c_red);
+			break;
+			
+		case "radio suicide on":
+			scr_text("You are fucking worthless");
+				scr_text_colour(0, 40, c_red, c_red, c_red, c_red);
+			scr_text("No one loves you ");
+				scr_text_colour(0, 40, c_red, c_red, c_red, c_red);
 			break;
 			
 		case "radio cancel":

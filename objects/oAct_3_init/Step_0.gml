@@ -41,5 +41,8 @@ switch (global.ending) {
 	case "ignorance is bliss":
 		room_goto(rAct_3_ignorance_room_1);
 		break;
+	case "suicide":
+		room_goto(rAct_3_suicide_room_1);
+		break;
 }
 

@@ -9,7 +9,7 @@ sprite_index = noone;
 if global.ending == "genocide" || global.npc_1_killed {
 	text_id = "suicide note";	
 }
-else if global.ending == "ignorance is bliss" {
+else if global.ending == "ignorance is bliss" || global.ending == "suicide" {
 	text_id = "suicide note too dark to read";	
 }
 else {

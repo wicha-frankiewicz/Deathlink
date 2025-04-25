@@ -78,6 +78,7 @@
     {"id":{"name":"oAcidPool","path":"objects/oAcidPool/oAcidPool.yy",},},
     {"id":{"name":"oAct_1_UI","path":"objects/oAct_1_UI/oAct_1_UI.yy",},},
     {"id":{"name":"oAct_3_init","path":"objects/oAct_3_init/oAct_3_init.yy",},},
+    {"id":{"name":"oBaloon","path":"objects/oBaloon/oBaloon.yy",},},
     {"id":{"name":"oBed","path":"objects/oBed/oBed.yy",},},
     {"id":{"name":"oBlueFuck","path":"objects/oBlueFuck/oBlueFuck.yy",},},
     {"id":{"name":"oBoss_Phase_1_Attack","path":"objects/oBoss_Phase_1_Attack/oBoss_Phase_1_Attack.yy",},},

@@ -11,7 +11,7 @@ switch room {
 	
 	case rAct_3_ignorance_room_2:
 		text_id = "jump barrier ignorance";
-		sprite_index = sJumpBarrier_Night;
+		sprite_index = sJumpBarrier_Night; 
 		break;
 }
 

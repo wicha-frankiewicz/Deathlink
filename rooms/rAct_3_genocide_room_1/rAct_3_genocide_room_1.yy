@@ -19,6 +19,7 @@
     {"name":"inst_3BE674A3","path":"rooms/rAct_3_genocide_room_1/rAct_3_genocide_room_1.yy",},
     {"name":"inst_2D299656","path":"rooms/rAct_3_genocide_room_1/rAct_3_genocide_room_1.yy",},
     {"name":"inst_2CE2C811","path":"rooms/rAct_3_genocide_room_1/rAct_3_genocide_room_1.yy",},
+    {"name":"inst_143CE00","path":"rooms/rAct_3_genocide_room_1/rAct_3_genocide_room_1.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -36,6 +37,7 @@
         {"$GMRInstance":"v1","%Name":"inst_3BE674A3","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3BE674A3","objectId":{"name":"oHopstitalBed_Engineer","path":"objects/oHopstitalBed_Engineer/oHopstitalBed_Engineer.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.0,"scaleY":2.0,"x":896.0,"y":544.0,},
         {"$GMRInstance":"v1","%Name":"inst_2D299656","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2D299656","objectId":{"name":"oHopstitalBed_Helicopter","path":"objects/oHopstitalBed_Helicopter/oHopstitalBed_Helicopter.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.0,"scaleY":-2.0,"x":1024.0,"y":224.0,},
         {"$GMRInstance":"v1","%Name":"inst_2CE2C811","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2CE2C811","objectId":{"name":"oSuicideNote","path":"objects/oSuicideNote/oSuicideNote.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":416.0,"y":128.0,},
+        {"$GMRInstance":"v1","%Name":"inst_143CE00","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_143CE00","objectId":{"name":"oBaloon","path":"objects/oBaloon/oBaloon.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.0,"scaleY":2.0,"x":128.0,"y":384.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4291611852,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],

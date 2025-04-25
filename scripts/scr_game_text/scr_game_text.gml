@@ -815,6 +815,26 @@ function scr_game_text(_text_id){
 			break;
 			
 			
+		// --- BALOON --- //
+		
+		case "baloon":
+			scr_text("It's a baloon");
+			break;
+			
+		case "baloon popped":
+			if global.ending == "hero" {
+				scr_text("A baloon");
+				scr_text("Despite saving everyone, you still popped the baloon");
+				scr_text("You sick fuck");
+					scr_text_colour(0, 20, c_red, c_red, c_red, c_red);
+			}
+			else {
+				scr_text("A baloon");
+				scr_text("It's popped");
+			}
+			break;
+			
+			
 		
 	}
 }

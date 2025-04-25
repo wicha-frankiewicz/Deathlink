@@ -2,6 +2,9 @@
 // https://help.yoyogames.com/hc/en-us/articles/360005277377 for more information
 function scr_game_text(_text_id){
 	switch (_text_id) {
+		
+		// --------------- ACT 2 --------------- //
+		
 		case "":
 			break;
 		//----- CRYING CHILD -----//
@@ -635,6 +638,156 @@ function scr_game_text(_text_id){
 			}
 			room_goto(rAct_3_init);
 			break;
+			
+			
+			
+			
+			
+			
+		// --------------- ACT 3 --------------- //
+		
+		// --- BED --- //
+		
+		case "hospital bed":
+			scr_text("Go back to bed?");
+			
+			scr_option("Yes", "hospital bed confirm");
+			scr_option("No", "hospital bed cancel");
+			break;
+			
+		case "hospital bed cancel":
+			if instance_exists(oTextbox) {
+				instance_destroy(oTextbox);	
+			}
+			break;
+			
+		case "hospital bed confirm":
+			if global.ending == "ignorance is bliss" {
+				scr_text("Are you sure? The game will end");
+					scr_text_colour(0, 50, c_red, c_red, c_red, c_red);
+					
+				scr_option("Yes", "hospital bed sleep");
+				scr_option("No", "hospital bed cancel");
+			}
+			else {
+				scr_text("But you do not feel tired");
+			}
+			break;
+			
+		case "hostpital bed sleep":
+			if instance_exists(oTextbox) {
+				instance_destroy(oTextbox);	
+			}
+			room_goto(rTitlescreen);
+			break;
+			
+		case "empty bed":
+			scr_text("A bed");
+			scr_text("It's empty");
+				scr_text_colour(0, 20, c_red, c_red, c_red, c_red);
+			break;
+			
+		case "hospital bed engineer killed":
+			scr_text("A bed");
+			scr_text("Its bloody");
+				scr_text_colour(0, 20, c_red, c_red, c_red, c_red);
+			break;
+		
+		case "hospital bed helicopter killed":
+			scr_text("A bed");
+			scr_text("It has a green stain");
+				scr_text_colour(0, 20, c_red, c_red, c_red, c_red);
+			break;
+			
+			
+		// --- JUMP BARRIER --- //
+			
+		case "jump barrier genocide":
+			scr_text("It's a long way down...");
+			scr_text("It's your turn");
+				scr_text_colour(0, 20, c_red, c_red, c_red, c_red);
+				
+			scr_option("Jump", "jump barrier jump");
+			scr_option("Don't jump", "jump barrier cancel");
+			break;
+		
+		case "jump barrier jump":
+			if instance_exists(oTextbox) {
+				instance_destroy(oTextbox);	
+			}
+			room_goto(rTitlescreen);
+			break;
+			
+		case "jump barrier cancel":
+			if instance_exists(oTextbox) {
+				instance_destroy(oTextbox);	
+			}
+			break;
+			
+		// --- RADIO --- //
+		
+		case "radio genocide":
+			scr_text("Turn on the radio?");
+			
+			scr_option("Yes", "radio genocide turn on");
+			scr_option("No", "radio genocide cancel");
+			break;
+			
+		case "radio genocide cancel":
+			if instance_exists(oTextbox) {
+				instance_destroy(oTextbox);	
+			}
+			break;
+			
+		case "radio genocide turn on":
+			oRadio.text_id = "radio genocide on";
+			global.radio_on = true;
+			audio_play_sound(sndRadioStatic, 1, true, 0.5);
+			scr_text("There doesnt seem to be any signal");
+			break;
+			
+		case "radio genocide on":
+			scr_text("turn the radio off?");
+			
+			scr_option("Yes", "radio genocide turn off");
+			scr_option("No", "radio genocide cancel");
+			break;
+			
+		case "radio genocide turn off":
+			scr_text("It won't turn off");
+				scr_text_colour(0, 20, c_red, c_red, c_red, c_red);
+			break;
+			
+		// --- SUICIDE NOTE --- //
+		
+		case "suicide note":
+			global.suicide_note_read = true;
+			oSuicideNote.text_id = "suicide note read";
+			if global.ending == "genocide" {
+				scr_text("It's a note");
+				scr_text("\"If you're reading this, I'm probably dead...\"");
+				scr_text("\"I've been struggling a lot for a long time and\"");
+				scr_text("You stopped reading from boredom");
+			}
+			else {
+				scr_text("It's a note");
+				scr_text("\"If you're reading this, I'm probably dead...\"");
+				scr_text("\"I've been struggling a lot for a long time and\"");
+				scr_text("\"No one seems to care\"");
+				scr_text("\"Even my best friend told me my life was worthless...\"");
+				scr_text("You don't want to read the note anymore");
+			}
+			break;
+			
+		case "suicide note read":
+			if global.ending == "genocide" {
+				scr_text("You are too bored to conitnue reading");	
+			}
+			else {
+				scr_text("There is nothing here");	
+			}
+			break;
+			
 			
 		
 	}

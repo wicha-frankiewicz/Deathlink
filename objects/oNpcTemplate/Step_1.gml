@@ -1,9 +1,8 @@
 var _s = id;
 
-if !instance_exists(oSceneTransition) && oPlayer_act2.spaceKeyPressed && distance_to_object(oPlayer_act2) < 50 && !instance_exists(oTextbox) && frame_delay == false {
-	oPlayer_act2.interacting_with = text_id;
-	create_textbox(text_id);
+if  oPlayer_act2.interacting_with == text_id && !instance_exists(oSceneTransition) && oPlayer_act2.spaceKeyPressed && distance_to_object(oPlayer_act2) < 50 && !instance_exists(oTextbox) && frame_delay == false {
 	frame_delay = true;
+	create_textbox(text_id);
 }
 else if !instance_exists(oTextbox) && frame_delay == true {
 	frame_delay = false;	

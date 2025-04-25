@@ -37,7 +37,7 @@ if(spaceKeyPressed) {
 				//"achievements" selected
 				case 2:
 				init_globals_act_2();
-				room_goto(rAct_2_room_3);
+				room_goto(rAct_2_room_10);
 					break;
 				//"exit" selected
 				case 3:

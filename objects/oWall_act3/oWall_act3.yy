@@ -10,8 +10,8 @@
     "path":"folders/Objects/Act III objects/Walls.yy",
   },
   "parentObjectId":{
-    "name":"oMovingObject",
-    "path":"objects/oMovingObject/oMovingObject.yy",
+    "name":"oWall_act2",
+    "path":"objects/oWall_act2/oWall_act2.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

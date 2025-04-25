@@ -6,7 +6,7 @@
   "name":"scr_option",
   "parent":{
     "name":"Other Text Scripts",
-    "path":"folders/Scripts/Act II Scripts/Dialogue System/Other Text Scripts.yy",
+    "path":"folders/Scripts/Global Scripts/Dialogue System/Other Text Scripts.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

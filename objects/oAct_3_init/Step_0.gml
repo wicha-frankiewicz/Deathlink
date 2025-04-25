@@ -1,4 +1,6 @@
-init_game_globals();
+
+
+init_globals_act_3();
 
 if instance_exists(oPlayer_act2) {
 	instance_destroy(oPlayer_act2);	
@@ -34,7 +36,7 @@ show_debug_message(global.ending);
 
 switch (global.ending) {
 	case "genocide":
-		room_goto(rAct_3_genocide);
+		room_goto(rAct_3_genocide_room_1);
 		break;
 }
 

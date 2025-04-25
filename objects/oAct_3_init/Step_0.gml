@@ -12,7 +12,7 @@ if global.kills == 4 {
 else if global.act_1_deathless {
 	global.ending = "ignorance is bliss";
 }
-else if global.kills == 0 && !global.npc_1_saved && !global.npc_helicopter_quest_complete && !global.npc_engineer_fight_won{
+else if global.kills == 0 && !global.npc_1_saved && !global.npc_helicopter_quest_complete {
 	//did nothing and went straight to bed
 	global.ending = "suicide";
 }
@@ -26,10 +26,11 @@ else if global.kills > 0 && global.npc_helicopter_quest_complete{
 	global.ending = "freedom";	
 }
 else {
-	//killed at least 1 person and helicopter not present
+	//killed at least 1 person and propellor quest not done
 	
 	//you can either "turn yourself in" or kill yourself
-	global.ending = "neutral";	
+	
+	global.ending = "police";	
 }
 
 show_debug_message(global.ending);
@@ -43,6 +44,9 @@ switch (global.ending) {
 		break;
 	case "suicide":
 		room_goto(rAct_3_suicide_room_1);
+		break;
+	case "hero":
+		room_goto(rAct_3_hero_room_1);
 		break;
 }
 

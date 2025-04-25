@@ -18,6 +18,10 @@ switch room {
 		text_id = "jump barrier suicide";
 		sprite_index = sJumpBarrier_Night; 
 		break;
+		
+	case rAct_3_hero_room_2:
+		text_id = "jump barrier hero";
+		break;
 }
 
 

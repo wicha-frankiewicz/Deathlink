@@ -32,6 +32,21 @@ switch room {
 			audio_play_sound(sndRadioSpeaking, 1, true, 0.5);	
 		}
 		break;
+		
+	case rAct_3_hero_room_1:
+		if global.radio_on && global.ending == "hero" {
+	 		text_id = "radio hero on";
+		}
+		else {
+			text_id = "radio hero";
+		}
+		
+		if text_id == "radio hero on" {
+			audio_play_sound(sndRadioSpeaking, 1, true, 0.5);	
+		}
+		break;
+		
+	
 }
 
 

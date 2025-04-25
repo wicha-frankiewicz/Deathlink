@@ -740,7 +740,39 @@ function scr_game_text(_text_id){
 			scr_option("Jump", "jump barrier jump");
 			scr_option("Do not", "jump barrier cancel");
 			break;
+
+		case "jump barrier hero":
+			scr_text("It's a long way down...");
 			
+			scr_option("Jump", "jump barrier cutscene");
+			scr_option("Do not", "jump barrier cancel");
+			break;
+			
+		case "jump barrier cutscene":
+			var barrier = instance_create_depth(oPlayer_act2.x, oPlayer_act2.y, 0, oCutsceneBarrier);
+			barrier.cutscene_id = "cutscene hero ending";
+		
+			scr_text("WAAAAAAAAAAAAAAAAAAIT...", 1);
+			scr_text_shake(0, 50, 2);
+			
+			scr_text("Please don't jump", 1);
+			scr_text("You're a really good friend and", 1);
+			scr_text("You're the reason I'm still alive", 1);
+			scr_text("You really helped me...", 1);
+			break;
+			
+		case "hero ending spawn helicopter":
+			scr_text("He's right", 1);
+			scr_text("You're a great person", 1);
+			scr_text("We would all hate to see you go...", 1);
+			break;
+			
+		case "hero ending spawn engineer":
+			scr_text("I actually wouldn't mind at all...", 1);
+			scr_text("...");
+			scr_text("That was a joke...", 1);
+			break;
+		
 		// --- RADIO --- //
 		
 		case "radio genocide":
@@ -805,6 +837,38 @@ function scr_game_text(_text_id){
 				scr_text_colour(0, 40, c_red, c_red, c_red, c_red);
 			break;
 			
+		case "radio hero":
+			scr_text("Turn on the radio?");
+			
+			scr_option("Yes", "radio hero turn on");
+			scr_option("No", "radio cancel");
+			break;
+			
+		case "radio hero turn on":
+			oRadio.text_id = "radio hero on";
+			global.radio_on = true;
+			audio_play_sound(sndRadioSpeaking, 1, true, 0.5);
+			scr_text("Welcome to todays news!");
+			scr_text("Its a lovely day today, with sunshine around the whole country");
+			scr_text("Its set to be sunny for the next week and a half, so get your sunscreen out, and head to the beach!");
+			break;
+			
+		case "radio hero on":
+			scr_text("Turn off the radio");
+			
+			scr_option("Yes", "radio hero turn off");
+			scr_option("No", "radio cancel");
+			break;
+			
+		case "radio hero turn off":
+			oRadio.text_id = "radio hero";
+			global.radio_on = false;
+			audio_stop_sound(sndRadioSpeaking);
+			if instance_exists(oTextbox) {
+				instance_destroy(oTextbox);	
+			}
+			break;
+			
 		case "radio cancel":
 			if instance_exists(oTextbox) {
 				instance_destroy(oTextbox);	
@@ -864,6 +928,24 @@ function scr_game_text(_text_id){
 				scr_text("A baloon");
 				scr_text("It's popped");
 			}
+			break;
+			
+		// --- CRYING CHILD --- //
+		case "npc crying child":
+			scr_text("Thank you for saving me!", 1);
+			scr_text("You're a good friend", 1);
+			break;
+			
+		// --- ENGINEER --- //
+		case "npc engineer hero":
+			scr_text("Hi...", 1);
+			scr_text("I'm still salty about that fight", 1);
+			scr_text("But I'm sorry", 1);
+			break;
+			
+		// --- HELICOPTER --- //
+		case "npc helicopter hero":
+			scr_text("Thanks again for the help bbg", 1);
 			break;
 			
 			

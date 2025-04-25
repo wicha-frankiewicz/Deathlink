@@ -777,6 +777,22 @@ function scr_game_text(_text_id){
 		case "jump barrier freedom":
 			scr_text("It's a ledge");
 			break;
+			
+		case "jump barrier police":
+			scr_text("The police are coming...");
+			scr_text("What will you do?");
+			
+			scr_option("Wait for the police", "jump barrier hand in");
+			scr_option("Take the easy way out", "jump barrier jump");
+			break;
+			
+		case "jump barrier hand in":
+			if instance_exists(oTextbox) {
+				instance_destroy(oTextbox);	
+			}
+			room_goto(rTitlescreen);
+			break;
+			
 		
 		// --- RADIO --- //
 		
@@ -905,7 +921,7 @@ function scr_game_text(_text_id){
 			break;
 			
 		case "radio freedom on":
-			scr_text("Turn off the radio");
+			scr_text("Turn off the radio?");
 			
 			scr_option("Yes", "radio freedom turn off");
 			scr_option("No", "radio cancel");
@@ -918,13 +934,65 @@ function scr_game_text(_text_id){
 			if instance_exists(oTextbox) {
 				instance_destroy(oTextbox);	
 			}
+			break;	
+			
+		case "radio police":
+			scr_text("Turn on the radio?");
+			
+			scr_option("Yes", "radio police turn on");
+			scr_option("No", "radio cancel");
 			break;
+			
+		case "radio police turn on":
+			oRadio.text_id = "radio police on";
+			global.radio_on = true;
+			audio_play_sound(sndRadioSpeaking, 1, true, 0.5);
+			scr_text("Breaking news");
+			scr_text("A horrible tragedy has happened at the local hospital");
+			if global.npc_engineer_killed {
+				scr_text("An engineer has been killed in the hospital");
+			}
+			if global.npc_helicopter_killed {
+				scr_text("A sentient helicopter was found dead at the hospital, submerged in a mysterious green liquid");
+			}
+			if global.npc_1_killed {
+				scr_text("A child was found to have comitted suicide last night");
+			}
+			if global.npc_helper_killed {
+				scr_text("And worst of all, a balloon was popped on that night...");
+				scr_text("That baloon had a wife and kids...");
+			}
+			scr_text("The individual thought to be responsible is you");
+				scr_text_colour(44, 50, c_red, c_red, c_red, c_red);
+				scr_text_shake(44, 50, 3);
+			scr_text("The police are coming");
+				scr_text_colour(0, 30, c_red, c_red, c_red, c_red);
+			break;
+			
+		case "radio police on":
+			scr_text("Turn off the radio?");
+			
+			scr_option("Yes", "radio police turn off");
+			scr_option("No", "radio cancel");
+			break;
+			
+		case "radio police turn off":
+			oRadio.text_id = "radio police";
+			global.radio_on = false;
+			audio_stop_sound(sndRadioSpeaking);
+			if instance_exists(oTextbox) {
+				instance_destroy(oTextbox);	
+			}
+			break;	
+			
 			
 		case "radio cancel":
 			if instance_exists(oTextbox) {
 				instance_destroy(oTextbox);	
 			}
 			break;
+			
+		
 			
 		// --- SUICIDE NOTE --- //
 		
@@ -1005,10 +1073,8 @@ function scr_game_text(_text_id){
 			break;
 			
 		case "npc engineer freedom":
-			scr_text("Looks like the cops are after you");
-			scr_text("You're COOKED");
-			scr_text("NYEHEHEHEHEHEE!!!!!!!!!!!", 1);
-					scr_text_shake(0, 25, 2);
+			scr_text("Looks like the cops are after you", 1);
+			scr_text("You're COOKED", 1);
 			break;
 			
 		// --- HELICOPTER --- //
@@ -1036,6 +1102,11 @@ function scr_game_text(_text_id){
 			}
 			var barrier_freedom = instance_create_depth(oPlayer_act2.x, oPlayer_act2.y, 0, oCutsceneBarrier);
 			barrier_freedom.cutscene_id = "cutscene freedom ending";
+			break;
+			
+		case "npc helicopter police":
+			scr_text("Looks like you're in hot water...", 1);
+			scr_text("I would help you evade the cops, but I can't move without my propellor", 1);
 			break;
 		
 			

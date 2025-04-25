@@ -59,6 +59,18 @@ switch room {
 		}
 		break;
 		
+	case rAct_3_police_room_1:
+		if global.radio_on && global.ending == "police" {
+	 		text_id = "radio police on";
+		}
+		else {
+			text_id = "radio police";
+		}
+		
+		if text_id == "radio police on" {
+			audio_play_sound(sndRadioSpeaking, 1, true, 0.5);	
+		}
+		break;
 	
 }
 

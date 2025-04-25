@@ -27,11 +27,6 @@ if room != rAct_3_hero_room_1 && room != rAct_3_hero_room_2 {
 		text_id = "npc helicopter init";
 	}
 }
-else {
-	if global.npc_helicopter_killed {
-		instance_destroy();	
-	}
-}
 
 
 

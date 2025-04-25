@@ -28,6 +28,10 @@ switch room {
 	case rAct_3_freedom_room_2:
 		text_id = "jump barrier freedom";
 		break;
+		
+	case rAct_3_police_room_2:
+		text_id = "jump barrier police";
+		break;
 }
 
 

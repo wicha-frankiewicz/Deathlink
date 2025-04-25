@@ -11,7 +11,7 @@ if text_id == "npc helicopter dead" {
 }
 else {
 
-	if instance_exists(oTextbox) && (oPlayer_act2.interacting_with == "npc helicopter" || oPlayer_act2.interacting_with == "npc helicopter init" || oPlayer_act2.interacting_with == "npc helicopter quest complete" || oPlayer_act2.interacting_with == "npc helicopter finish quest" || oPlayer_act2.interacting_with == "npc helicopter hero ending"){
+	if instance_exists(oTextbox) && (oPlayer_act2.interacting_with == "npc helicopter" || oPlayer_act2.interacting_with == "npc helicopter init" || oPlayer_act2.interacting_with == "npc helicopter quest complete" || oPlayer_act2.interacting_with == "npc helicopter finish quest" || oPlayer_act2.interacting_with == "npc helicopter hero ending" || oPlayer_act2.interacting_with == "npc helicopter police"){
 		if oTextbox.draw_char != string_length(oTextbox.text[oTextbox.page]) {
 			if !global.npc_helicopter_quest_complete {
 				sprite_index = sNpcHelicopter_Speaking;
@@ -45,5 +45,11 @@ else {
 	}
 	else if oPlayer_act2.x > bbox_right && image_xscale = -instance_image_xscale {
 		image_xscale = instance_image_xscale;	
+	}
+}
+
+if room == rAct_3_freedom_room_1 || room == rAct_3_police_room_1{
+	if global.npc_helicopter_killed {
+		instance_destroy();	
 	}
 }

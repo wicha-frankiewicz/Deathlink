@@ -6,7 +6,7 @@ function init_globals_act_2(){
 		
 		//--- global vars for npc's ---//
 		
-		global.npc_1_saved = false;
+		global.npc_1_saved = true;
 		global.npc_1_killed = false;
 		
 		global.npc_helper_init = false;
@@ -16,8 +16,8 @@ function init_globals_act_2(){
 		global.npc_helicopter_init = false;
 		global.npc_helicopter_mentioned_engineer = false;
 		global.npc_helicopter_propellor_found = false;
-		global.npc_helicopter_quest_complete = true;
-		global.npc_helicopter_killed = false;
+		global.npc_helicopter_quest_complete = false;
+		global.npc_helicopter_killed = true;
 		
 		global.npc_engineer_init = false;
 		global.npc_engineer_fighting = false;
@@ -26,7 +26,7 @@ function init_globals_act_2(){
 		
 		//--- global vars for kills ---//
 		
-		global.kills = 1;
+		global.kills = 2;
 		
 		global.kill_feeling = ["", "you feel sick", "you feel your heart pumping faster", 
 								"you feel proud", "It's nothing special"];

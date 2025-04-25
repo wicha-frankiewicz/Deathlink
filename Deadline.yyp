@@ -157,6 +157,8 @@
     {"id":{"name":"rAct_3_ignorance_room_1","path":"rooms/rAct_3_ignorance_room_1/rAct_3_ignorance_room_1.yy",},},
     {"id":{"name":"rAct_3_ignorance_room_2","path":"rooms/rAct_3_ignorance_room_2/rAct_3_ignorance_room_2.yy",},},
     {"id":{"name":"rAct_3_init","path":"rooms/rAct_3_init/rAct_3_init.yy",},},
+    {"id":{"name":"rAct_3_police_room_1","path":"rooms/rAct_3_police_room_1/rAct_3_police_room_1.yy",},},
+    {"id":{"name":"rAct_3_police_room_2","path":"rooms/rAct_3_police_room_2/rAct_3_police_room_2.yy",},},
     {"id":{"name":"rAct_3_suicide_room_1","path":"rooms/rAct_3_suicide_room_1/rAct_3_suicide_room_1.yy",},},
     {"id":{"name":"rAct_3_suicide_room_2","path":"rooms/rAct_3_suicide_room_2/rAct_3_suicide_room_2.yy",},},
     {"id":{"name":"rInit","path":"rooms/rInit/rInit.yy",},},
@@ -268,6 +270,8 @@
     {"roomId":{"name":"rAct_3_hero_room_2","path":"rooms/rAct_3_hero_room_2/rAct_3_hero_room_2.yy",},},
     {"roomId":{"name":"rAct_3_freedom_room_1","path":"rooms/rAct_3_freedom_room_1/rAct_3_freedom_room_1.yy",},},
     {"roomId":{"name":"rAct_3_freedom_room_2","path":"rooms/rAct_3_freedom_room_2/rAct_3_freedom_room_2.yy",},},
+    {"roomId":{"name":"rAct_3_police_room_1","path":"rooms/rAct_3_police_room_1/rAct_3_police_room_1.yy",},},
+    {"roomId":{"name":"rAct_3_police_room_2","path":"rooms/rAct_3_police_room_2/rAct_3_police_room_2.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

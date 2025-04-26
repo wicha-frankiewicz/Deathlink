@@ -106,7 +106,7 @@ if level_type == 1 {
 	}
 }
 
-//play glitch sound 
+//play sounds 
 if glitch_cutscene && !audio_is_playing(sndGlitch) {
 	audio_play_sound(sndGlitch, 1, false);	
 }
@@ -114,3 +114,12 @@ else if !glitch_cutscene && audio_is_playing(sndGlitch) {
 	audio_stop_sound(sndGlitch);	
 }
 
+
+if camera_zoom_timer > 0 && !audio_is_playing(sndLevelTransition) {
+	audio_play_sound(sndLevelTransition, 1, false, 0.25, 1.5, 1.25);	
+	audio_stop_sound(sndAlarm);
+}
+
+if level_type == 1 && level_timer <= 180 && !audio_is_playing(sndAlarm) && !audio_is_playing(sndLevelTransition) && !global.cutscene{
+	audio_play_sound(sndAlarm, 1, false, 0.25, 0, 1.75);	
+}

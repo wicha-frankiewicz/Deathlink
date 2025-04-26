@@ -76,3 +76,10 @@ random_timer_2 = irandom_range(5, 50);
 random_timer_3 = irandom_range(5, 50);
 random_timer_4 = irandom_range(5, 15);
 
+glitch_draw_frames_1 = irandom_range(5, 30);
+glitch_draw_frames_2 = irandom_range(5, 30);
+glitch_draw_frames_3 = irandom_range(5, 30);
+glitch_draw_frames_4 = irandom_range(5, 30);
+
+glitch_timer = 0;
+

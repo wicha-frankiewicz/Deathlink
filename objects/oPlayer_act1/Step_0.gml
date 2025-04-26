@@ -1,16 +1,27 @@
-//TODO: add collision handling for moving platforms
+
 
 depth = -100;
 
 get_player_inputs();
 
+//restarting the level for the dying levels
+if rKeyPressed {
+	oAct_1_UI.level_timer = 1;	
+}
+
 //deal with x movement
 
-if !inverted_controls {
-	x_dir = rightKey - leftKey;
+
+x_dir = rightKey - leftKey;
+
+if instance_exists(oSceneTransition) {
+	x_dir = 0;	
 }
-else {
-	x_dir = leftKey - rightKey;
+
+if (oAct_1_UI.level_timer <= 0 || oAct_1_UI.level_was_completed) && oAct_1_UI.level_type == 1 {
+	x_vel = 0;
+	y_vel = 0;
+	exit;
 }
 
 x_vel += x_dir*x_accel;

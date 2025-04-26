@@ -6,6 +6,26 @@ if instance_exists(oPlayer_act2) {
 	instance_destroy(oPlayer_act2);	
 }
 
+if instance_exists(oAct_1_UI) {
+	instance_destroy(oAct_1_UI);	
+}
+
+if instance_exists(oCameraBorderLeft) {
+	instance_destroy(oCameraBorderLeft)	
+}
+
+if instance_exists(oCameraBorderRight) {
+	instance_destroy(oCameraBorderRight)	
+}
+
+if instance_exists(oCameraBorderUp) {
+	instance_destroy(oCameraBorderUp)	
+}
+
+draw_set_font(fntSmall);
+draw_set_valign(fa_middle);
+draw_set_halign(fa_center);
+
 if global.kills == 4 {
 	global.ending = "genocide";	
 }
@@ -22,15 +42,23 @@ else if global.kills == 0 && global.npc_1_saved && global.npc_helicopter_quest_c
 else if global.kills == 1 && global.npc_helper_killed && global.npc_1_saved && global.npc_helicopter_quest_complete{
 	global.ending = "hero"; //same as her ending but the balloon is popped
 }
-else if global.kills > 0 && global.npc_helicopter_quest_complete{
+else if global.kills > 0 && global.npc_helicopter_quest_complete {
 	global.ending = "freedom";	
 }
-else {
+else if global.kills == 0 && !global.npc_1_saved && !global.npc_1_killed && global.npc_helicopter_quest_complete {
+	global.ending = "freedom";	
+}
+else if global.kills > 0 {
 	//killed at least 1 person and propellor quest not done
 	
 	//you can either "turn yourself in" or kill yourself
 	
 	global.ending = "police";	
+}
+else {
+	//if the playter did anything else default to suicide ending
+	//example: player does nothing except savnig the crying child
+	global.ending = "suicide";	
 }
 
 show_debug_message(global.ending);

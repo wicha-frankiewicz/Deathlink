@@ -24,6 +24,10 @@ if global.suicide_note_read {
 	text_id = "suicide note read";	
 }
 
+if global.npc_1_saved {
+	instance_destroy();	
+}
+
 
 
 

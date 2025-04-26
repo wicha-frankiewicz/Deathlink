@@ -27,17 +27,17 @@ if(spaceKeyPressed) {
 			switch(pos) {
 				//"new game" selected
 				case 0:
-					room_goto(rAct_2_room_1);
+					room_goto(rAct_1_room_1a);
 					break;
 				//"settings" selected
 				case 1:
 				instance_create_depth(0, 0, -100, oAct_1_UI);
-				room_goto(rAct_1_room_6b);
+				room_goto(rAct_1_room_6a);
 					break;
 				//"achievements" selected
 				case 2:
 				init_globals_act_2();
-				room_goto(rAct_2_room_10);
+				room_goto(rAct_2_room_1);
 					break;
 				//"exit" selected
 				case 3:

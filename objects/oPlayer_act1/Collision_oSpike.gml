@@ -13,11 +13,15 @@ if !collision_obj.create_ghost {
 	else {
 		if room == rAct_1_room_6b {
 			instance_destroy(oAct_1_UI);
-			room_goto(rTitlescreen);
+			instance_destroy(oCameraBorderLeft);
+			instance_destroy(oCameraBorderRight);
+			instance_destroy(oCameraBorderUp);
+			room_goto(rAct_2_init);
 		}
 		else {
-			oAct_1_UI.level++;
-			room_goto_next();
+			if !oAct_1_UI.level_was_completed {
+				oAct_1_UI.level_complete = true;
+			}
 		}
 	}
 }

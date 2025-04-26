@@ -636,7 +636,8 @@ function scr_game_text(_text_id){
 			if instance_exists(oTextbox) {
 				instance_destroy(oTextbox);
 			}
-			room_goto(rAct_3_init);
+			var transition = instance_create_depth(0, 0, -999, oSceneTransition)
+			transition.destination_room = rAct_3_init;
 			break;
 			
 			
@@ -678,7 +679,8 @@ function scr_game_text(_text_id){
 			if instance_exists(oTextbox) {
 				instance_destroy(oTextbox);	
 			}
-			room_goto(rTitlescreen);
+			var transition = instance_create_depth(0, 0, -999, oSceneTransition)
+			transition.destination_room = rTitlescreen;
 			break;
 			
 		case "empty bed":
@@ -719,7 +721,8 @@ function scr_game_text(_text_id){
 			if instance_exists(oTextbox) {
 				instance_destroy(oTextbox);	
 			}
-			room_goto(rTitlescreen);
+			var transition = instance_create_depth(0, 0, -999, oSceneTransition)
+			transition.destination_room = rTitlescreen;
 			break;
 			
 		case "jump barrier cancel":
@@ -790,7 +793,8 @@ function scr_game_text(_text_id){
 			if instance_exists(oTextbox) {
 				instance_destroy(oTextbox);	
 			}
-			room_goto(rTitlescreen);
+			var transition = instance_create_depth(0, 0, -999, oSceneTransition)
+			transition.destination_room = rTitlescreen;
 			break;
 			
 		

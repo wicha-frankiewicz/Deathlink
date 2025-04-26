@@ -39,7 +39,7 @@ if(spaceKeyPressed) {
 					var transition = instance_create_depth(0, 0, -999, oSceneTransition);
 					transition.destination_room = rAct_1_room_1a;
 					break;
-				//"settings" selected
+				//"Credits" selected
 				case 1:
 				instance_create_depth(0, 0, -100, oAct_1_UI);
 				room_goto(rAct_1_room_6a);

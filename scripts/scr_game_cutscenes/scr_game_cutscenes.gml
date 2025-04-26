@@ -134,7 +134,7 @@ function scr_game_cutscenes(cutscene_id, barrier_instance){
 					scr_move_object(-10, 0, 35, oNpc_Engineer);
 					
 					var inst = instance_create_depth(0, 0, -999, oSceneTransition);
-					inst.destination_room = rTitlescreen;
+					inst.destination_room = rEnding;
 				}
 				
 				
@@ -156,7 +156,7 @@ function scr_game_cutscenes(cutscene_id, barrier_instance){
 			if barrier_instance.cutscene_frames == 300 {
 					
 					var inst = instance_create_depth(0, 0, -999, oSceneTransition);
-					inst.destination_room = rTitlescreen;
+					inst.destination_room = rEnding;
 				}
 			
 			oPlayer_act2.x = oNpc_Helicopter.x + 32;

@@ -1,4 +1,4 @@
-depth = 10;
+depth = -1;
 
 if instance_exists(oMenu) {
 	exit;	

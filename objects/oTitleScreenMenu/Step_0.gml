@@ -41,16 +41,11 @@ if(spaceKeyPressed) {
 					break;
 				//"Credits" selected
 				case 1:
-				instance_create_depth(0, 0, -100, oAct_1_UI);
-				room_goto(rAct_1_room_6a);
+					var transition = instance_create_depth(0, 0, -999, oSceneTransition);
+					transition.destination_room = rCredits;
 					break;
-				//"achievements" selected
+				//"Exit" selected
 				case 2:
-				init_globals_act_2();
-				room_goto(rAct_2_room_1);
-					break;
-				//"exit" selected
-				case 3:
 					game_end();
 					break;
 			}

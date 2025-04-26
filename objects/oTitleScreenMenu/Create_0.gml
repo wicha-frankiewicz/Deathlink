@@ -4,8 +4,7 @@
 //title screen menu
 option[0, 0] = "New Game";
 option[0, 1] = "Credits";
-option[0, 2] = "Achievements";
-option[0, 3] = "Exit";
+option[0, 2] = "Exit";
 
 col_default = c_white;
 highlight = c_yellow;

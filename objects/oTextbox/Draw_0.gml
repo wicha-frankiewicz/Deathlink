@@ -96,7 +96,8 @@ if text_pause_timer <= 0 {
 				audio_sound_pitch(snd[page], random_range(0.8, 1.2));
 				switch snd[page] {
 					case 0:
-						//play no sound for now (interacting with object)
+						//interacting with object
+						audio_play_sound(sndDialogueObject, 1, false, 0.5);
 						break;
 					//npc 1 (or any npc for now)
 					case 1:

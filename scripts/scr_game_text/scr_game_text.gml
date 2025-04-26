@@ -564,21 +564,27 @@ function scr_game_text(_text_id){
 			break;
 			
 		case "portal head north":
-			room_goto(rAct_2_room_10);
+			var transition = instance_create_depth(0, 0, -999, oSceneTransition);
+			transition.destination_room = rAct_2_room_10;
 			oPlayer_act2.x = 640;
 			oPlayer_act2.y = 160;
+			oPlayer_act2.sprite_index = noone;
 			break;
 				
 		case "portal head west":
-			room_goto(rAct_2_room_5);
+			var transition = instance_create_depth(0, 0, -999, oSceneTransition);
+			transition.destination_room = rAct_2_room_5;
 			oPlayer_act2.x = 360;
 			oPlayer_act2.y = 160;
+			oPlayer_act2.sprite_index = noone;
 			break;
 			
 		case "portal head east":
-			room_goto(rAct_2_room_9);
+			var transition = instance_create_depth(0, 0, -999, oSceneTransition);
+			transition.destination_room = rAct_2_room_9;
 			oPlayer_act2.x = 928;
 			oPlayer_act2.y = 160;
+			oPlayer_act2.sprite_index = noone;
 			break;
 			
 		case "portal cancel":
@@ -680,7 +686,7 @@ function scr_game_text(_text_id){
 				instance_destroy(oTextbox);	
 			}
 			var transition = instance_create_depth(0, 0, -999, oSceneTransition)
-			transition.destination_room = rTitlescreen;
+			transition.destination_room = rEnding;
 			break;
 			
 		case "empty bed":
@@ -722,7 +728,7 @@ function scr_game_text(_text_id){
 				instance_destroy(oTextbox);	
 			}
 			var transition = instance_create_depth(0, 0, -999, oSceneTransition)
-			transition.destination_room = rTitlescreen;
+			transition.destination_room = rEnding;
 			break;
 			
 		case "jump barrier cancel":
@@ -794,7 +800,7 @@ function scr_game_text(_text_id){
 				instance_destroy(oTextbox);	
 			}
 			var transition = instance_create_depth(0, 0, -999, oSceneTransition)
-			transition.destination_room = rTitlescreen;
+			transition.destination_room = rEnding;
 			break;
 			
 		
@@ -1112,6 +1118,98 @@ function scr_game_text(_text_id){
 			scr_text("Looks like you're in hot water...", 1);
 			scr_text("I would help you evade the cops, but I can't move without my propellor", 1);
 			break;
+			
+			
+			
+			
+			
+		// ---------- CREDITS ---------- //
+		
+		case "npc engineer credits":
+			scr_text("Bet you didn't expect to see MEEE here", 1);
+			scr_text("uh... if you haven't played the game yet though you should probably do that to avoid spoilers", 1);
+			scr_text("Either way you can ask me about the game!!!", 1);
+			
+			scr_option("Who made the game?", "credits game author");
+			scr_option("Who made the art?", "credits art");
+			scr_option("Who made the sound effects?", "credits sfx");
+			scr_option("Did you use any tutorials?", "credits tutorials");
+			scr_option("Bye!", "credits exit");
+			break;
+			
+		case "npc engineer credits anything else":
+			scr_text("Anything else you want to know?", 1);
+			
+			scr_option("Who made the game?", "credits game author");
+			scr_option("Who made the art?", "credits art");
+			scr_option("Who made the sound effects?", "credits sfx");
+			scr_option("Did you use any tutorials?", "credits tutorials");
+			scr_option("Bye!", "credits exit");
+			break;
+			
+		case "credits exit":
+			if instance_exists(oTextbox) {
+				instance_destroy(oTextbox);
+			}
+			var transition = instance_create_depth(0, 0, -999, oSceneTransition);
+			transition.destination_room = rTitlescreen;
+			break;
+			
+		case "credits game author":
+			scr_text("I MADE THE GAME!!! OBVIOUSLY", 1);
+				scr_text_shake(0, 100, 2);
+			
+			scr_option("...", "npc engineer credits anything else");
+			scr_option("What about Marek?", "npc engineer take credit");
+			break;
+			
+		case "npc engineer take credit":
+			scr_text("Who the fuck is that guy?", 1);
+			scr_text("I MADE THE GAME", 1);
+				scr_text_shake(0, 100, 2);
+			scr_text("And any prizes this game gets are legally MINE!", 1);
+				scr_text_shake(41, 50, 2);
+			
+			scr_option("agreed", "npc engineer credits anything else");
+			break;
+			
+		case "credits art":
+			scr_text("The art?", 1);
+			scr_text("Marek made that, I take no credit for it", 1);
+			scr_text("Thats why its so shit xx", 1);
+			
+			scr_option("agreed", "npc engineer credits anything else");
+			break;
+			
+		case "credits sfx":
+			scr_text("Ahh the sound effcts", 1);
+			scr_text("Erm...", 1);
+			scr_text("I kindly pointed a gun at some AI models to generate some sound effects", 1);
+				scr_text_float(2, 7);
+			scr_text("The sound files behind my voice is made by AI", 1);
+			scr_text("And all the radio sounds too!", 1);
+			scr_text("Not everything is AI tho", 1);
+			scr_text("The rest of them are samples from the internet", 1);
+			scr_text("Marek is a lazy fuck and didnt make me any sound effects himself", 1);
+			
+			scr_option("agreed", "npc engineer credits anything else");
+			break;
+			
+		case "credits tutorials":
+			scr_text("Me?", 1);
+			scr_text("TUTORIALS???", 1);
+				scr_text_shake(0, 20, 5);
+			scr_text("Only a dumb shit would need those...", 1);
+			scr_text("Marek used some... NOT ME THOUGH", 1);
+				scr_text_shake(18, 50, 3);
+			scr_text("He told me that apparently Peyton Burnham makes some pretty goated tutorals for GameMaker", 1);
+			scr_text("NOT THAT I WOULD KNOW", 1);
+				scr_text_shake(0, 50, 3);
+			
+			scr_option("...", "npc engineer credits anything else");
+			break;
+			
+			
 		
 			
 		

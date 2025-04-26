@@ -9,10 +9,12 @@ if instance_exists(oPlayer_act2) {
 
 //logic to start the animation
 if spaceKeyPressed && image_index == 0 && !attacking {
+	audio_play_sound(sndSlash, 1, false, 0.5, 0, random_range(0.8, 1.2));
 	attacking = true;
 	animation_forward = true;
 }
 else if spaceKeyPressed && image_index == (image_number - 1) && !attacking {
+	audio_play_sound(sndSlash, 1, false, 0.5, 0, random_range(0.8, 1.2));
 	attacking = true;	
 	animation_forward = false;
 }

@@ -8,4 +8,8 @@ function init_game_globals(){
 	global.act = 0;
 	
 	global.cutscene = false;
+	
+	//globals loaded from file
+	
+	global.endings_found = 0;
 }

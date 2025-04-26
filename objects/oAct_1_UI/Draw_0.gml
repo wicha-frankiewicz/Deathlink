@@ -3,7 +3,7 @@ draw_set_valign(fa_bottom);
 draw_set_halign(fa_center);
 
 var zoom_scale = 1280 / camera_get_view_width(view_camera[0]);
-show_debug_message(zoom_scale);
+//show_debug_message(zoom_scale);
 
 var ui_x1 = camera_get_view_x(view_camera[0]);
 var ui_y1 = camera_get_view_y(view_camera[0]);
@@ -50,4 +50,29 @@ else if level_type == 1 {
 	else {
 		draw_text_transformed_color(text_x, text_y, "0.00", 1/zoom_scale, 1/zoom_scale, 0, time_col, time_col, time_col, time_col, 1);
 	}
+}
+
+if glitch_cutscene {
+	if glitch_cutscene_timer % 3 == 0 {
+		glitch_col_1 = make_color_rgb(irandom(255), irandom(255), irandom(255));
+		glitch_col_2 = make_color_rgb(irandom(255), irandom(255), irandom(255));
+		glitch_col_3 = make_color_rgb(irandom(255), irandom(255), irandom(255));
+		glitch_col_4 = make_color_rgb(irandom(255), irandom(255), irandom(255));
+	}
+	if glitch_cutscene_timer % random_timer_1 == 0 {
+		random_timer_1 = irandom_range(5, 50);
+		glitch_x1 = irandom(2000);
+	}
+	if glitch_cutscene_timer % random_timer_2 == 0 {
+		random_timer_2 = irandom_range(5, 50);
+		glitch_y1 = irandom(1000);
+	}
+	if glitch_cutscene_timer % random_timer_3 == 0 {
+		random_timer_3 = irandom_range(5, 100);
+		glitch_x2 = irandom_range(500, 1000);
+	}
+	
+	draw_rectangle_color(glitch_x1, 0, glitch_x1 + 50, 1000, glitch_col_1, glitch_col_1, glitch_col_1, glitch_col_1, false);
+	draw_rectangle_color(0, glitch_y1, 2000, glitch_y1 + 10, glitch_col_2, glitch_col_2, glitch_col_2, glitch_col_2, false);
+	draw_rectangle_color(glitch_x2, 0, glitch_x2 + 200, 1000, glitch_col_3, glitch_col_3, glitch_col_3, glitch_col_3, false);
 }

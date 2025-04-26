@@ -23,6 +23,11 @@ if (oAct_1_UI.level_timer <= 0 || oAct_1_UI.level_was_completed) && oAct_1_UI.le
 	y_vel = 0;
 	exit;
 }
+else if oAct_1_UI.level_type == 0 && oAct_1_UI.glitch_cutscene {
+	x_vel = 0;
+	y_vel = 0;
+	exit;
+}
 
 x_vel += x_dir*x_accel;
 

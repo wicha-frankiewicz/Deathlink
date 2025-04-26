@@ -5,7 +5,7 @@ if oAct_1_UI.level_type == 1 {
 	if hue > 255 {
 		hue = 0;
 	}
-	show_debug_message(pos_array);
+	//show_debug_message(pos_array);
 	
 	for (var i = array_length(pos_array); i > 0; i--) {
 		pos_array[i] = pos_array[i-1];

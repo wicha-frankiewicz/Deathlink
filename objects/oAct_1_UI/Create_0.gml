@@ -46,3 +46,28 @@ level_complete = false;
 level_was_completed = false;
 
 time_col = c_white;
+
+//for the type 0 levels
+act_1_died = false;
+glitch_cutscene = false;
+
+glitch_cutscene_frames = 300;
+glitch_cutscene_timer = 0;
+
+ignore_death_frames = 5;
+ignore_death_timer = 0;
+
+//for the glitch cutscene
+glitch_col_1 = make_color_rgb(irandom(255), irandom(255), irandom(255));
+glitch_col_2 = make_color_rgb(irandom(255), irandom(255), irandom(255));
+glitch_col_3 = make_color_rgb(irandom(255), irandom(255), irandom(255));
+glitch_col_4 = make_color_rgb(irandom(255), irandom(255), irandom(255));
+
+glitch_x1 = 0;
+glitch_x2 = 0;
+glitch_y1 = 0;
+
+random_timer_1 = irandom_range(5, 50);
+random_timer_2 = irandom_range(5, 50);
+random_timer_3 = irandom_range(5, 50);
+

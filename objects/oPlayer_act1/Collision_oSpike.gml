@@ -1,14 +1,14 @@
 
+
+
 collision_obj = instance_place(x, y, oSpike);
 if collision_obj.object_index == oLaser {
 	collision_obj.x = collision_obj.x_temp;
 	collision_obj.y = collision_obj.y_temp;
 }
 if !collision_obj.create_ghost {
-	if oAct_1_UI.level_type == 0 {
-		oAct_1_UI.level_type = 1;
-		oAct_1_UI.level = 1;
-		room_goto(rAct_1_room_1b);
+	if oAct_1_UI.level_type == 0 && !oAct_1_UI.glitch_cutscene {
+		oAct_1_UI.act_1_died = true;
 	}
 	else {
 		if room == rAct_1_room_6b {
@@ -19,7 +19,7 @@ if !collision_obj.create_ghost {
 			room_goto(rAct_2_init);
 		}
 		else {
-			if !oAct_1_UI.level_was_completed {
+			if oAct_1_UI.level_type == 1 && !oAct_1_UI.level_was_completed {
 				oAct_1_UI.level_complete = true;
 			}
 		}

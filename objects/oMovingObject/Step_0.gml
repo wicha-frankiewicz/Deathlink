@@ -1,3 +1,9 @@
+if instance_exists(oAct_1_UI) {
+	if oAct_1_UI.glitch_cutscene {
+		exit;	
+	}
+}
+
 //for figuring out velocity of moving obj later
 x_temp = x;
 y_temp = y;

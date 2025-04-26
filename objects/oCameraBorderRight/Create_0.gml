@@ -8,3 +8,5 @@ y_vel = 0;
 
 sprite_index = noone;
 mask_index = sCameraBorderRight;
+
+dying_levels_setup = false;

@@ -9,7 +9,6 @@ function get_menu_inputs(){
 	spaceKeyPressed = keyboard_check_pressed(vk_space);
 	escKeyPressed = keyboard_check_pressed(vk_escape);
 	
-	//fullscreen toggle button
-	//not yet implemented
+	//for fullscreen toggle
 	f4KeyPressed = keyboard_check_pressed(vk_f4);
 }

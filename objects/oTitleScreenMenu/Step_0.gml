@@ -1,8 +1,16 @@
 get_menu_inputs();
 
+if instance_exists(oSceneTransition) {
+	exit;	
+}
+
 //determine new menu position
 
 pos += downKeyPressed - upKeyPressed;
+
+if downKeyPressed - upKeyPressed != 0 {
+	audio_play_sound(sndSwitchSelect, 1, false);	
+}
 
 if pos >= array_length(option[menu_level]) {
 	pos = 0;
@@ -27,7 +35,9 @@ if(spaceKeyPressed) {
 			switch(pos) {
 				//"new game" selected
 				case 0:
-					room_goto(rAct_1_room_1a);
+					audio_play_sound(sndNewGame, 1, false, 0.5);
+					var transition = instance_create_depth(0, 0, -999, oSceneTransition);
+					transition.destination_room = rAct_1_room_1a;
 					break;
 				//"settings" selected
 				case 1:

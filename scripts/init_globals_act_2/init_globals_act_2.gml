@@ -41,5 +41,7 @@ function init_globals_act_2(){
 		global.north_portal_activated = false;
 		global.east_portal_activated = false;
 		global.portals_activated = 0;
+		
+		global.act = 2;
 	}
 }

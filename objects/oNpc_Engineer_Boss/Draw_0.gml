@@ -1,5 +1,8 @@
-/// @description Insert description here
-// You can write your code in this editor
+depth = 10;
+
+if instance_exists(oMenu) {
+	exit;	
+}
 
 if !global.npc_engineer_fight_won {
 	animation_frame++;

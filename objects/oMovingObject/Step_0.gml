@@ -8,6 +8,10 @@ if instance_exists(oAct_1_UI) {
 	}
 }
 
+if instance_exists(oMenu) {
+	exit;	
+}
+
 
 
 switch (move_type) {

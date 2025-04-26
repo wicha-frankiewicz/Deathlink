@@ -4,4 +4,8 @@ function init_game_globals(){
 	global.act_1_init = false;
 	global.act_2_entered = false;
 	global.act_3_entered = false;
+	
+	global.act = 0;
+	
+	global.cutscene = false;
 }

@@ -9,5 +9,7 @@ function init_globals_act_3(){
 		global.radio_on = false;
 		
 		global.suicide_note_read = false;
+		
+		global.act = 3;
 	}
 }

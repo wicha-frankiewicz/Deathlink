@@ -1,3 +1,9 @@
+depth = 10;
+
+if instance_exists(oMenu) {
+	exit;	
+}
+
 switch(dir){
 	case "up":
 		x_vel = 0;

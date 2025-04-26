@@ -10,4 +10,7 @@ move_x = 0;
 move_y = 0;
 move_frames = 0;
 
+frame_delay_timer = 0;
+frame_delay_frames = 3;
+
 instance_image_xscale = image_xscale;

@@ -1,3 +1,9 @@
+depth = 10;
+
+if instance_exists(oMenu) {
+	exit;	
+}
+
 
 //decide what phase to use
 if !global.npc_engineer_fight_won && hp != 0 {

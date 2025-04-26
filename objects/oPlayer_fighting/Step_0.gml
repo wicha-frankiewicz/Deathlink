@@ -1,4 +1,8 @@
+depth = 10;
 
+if instance_exists(oMenu) {
+	exit;	
+}
 
 get_player_inputs();
 

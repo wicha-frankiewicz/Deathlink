@@ -1,3 +1,4 @@
+
 if image_index == 1 {
 	draw_sprite_ext(sprite_index, image_index, x, y, 1, 1, 0, make_color_hsv(hue, 255, 255), image_alpha);
 	draw_sprite_ext(sprite_index, image_index, pos_array[3, 0], pos_array[3, 1], 1, 1, 0, make_color_hsv(hue, 255, 255), 0.5);

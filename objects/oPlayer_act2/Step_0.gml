@@ -1,3 +1,9 @@
+depth = 10;
+
+if instance_exists(oMenu) {
+	exit;	
+}
+
 if room = rAct_2_arena {
 	visible = false;	
 }

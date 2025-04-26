@@ -1,0 +1,1 @@
+global.act = 1.5;

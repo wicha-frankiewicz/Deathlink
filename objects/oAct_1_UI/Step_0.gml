@@ -1,7 +1,9 @@
-get_menu_inputs();
 
-if escKeyPressed {
-	//open menu	
+if glitch_cutscene || (level_type == 1 && (camera_zoom_timer > 0 || room_transition_timer > 0)){
+	global.cutscene = true;	
+}
+else {
+	global.cutscene = false;	
 }
 
 
@@ -12,6 +14,12 @@ if escKeyPressed {
 //show_debug_message(room_get_name(room));
 
 //workaround for some bug i cant fix
+
+if instance_exists(oMenu) {
+	exit;
+}	
+
+
 if level_type == 1 && (room = rAct_1_room_2a || room == rAct_1_room_3a || room == rAct_1_room_4a || room == rAct_1_room_5a || room == rAct_1_room_6a) {
 	room_goto(rAct_1_dying_levels_init);	
 }

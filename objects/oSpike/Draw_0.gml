@@ -1,3 +1,7 @@
+if oAct_1_UI.level_type == 1 && !create_ghost {
+	col = make_color_hsv(oPlayer_act1.hue, 255, 255);
+}
+
 
 switch(orientation) {
 	case 90:

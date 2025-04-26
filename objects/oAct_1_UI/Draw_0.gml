@@ -71,8 +71,16 @@ if glitch_cutscene {
 		random_timer_3 = irandom_range(5, 100);
 		glitch_x2 = irandom_range(500, 1000);
 	}
+	if glitch_cutscene_timer % random_timer_4 == 0 {
+		random_timer_3 = irandom_range(5, 15);
+		glitch_text_x = irandom_range(0, 1000);
+		glitch_text_y = irandom_range(0, 1000);
+		glitch_text_scale = random_range(1, 20);
+		
+	}
 	
 	draw_rectangle_color(glitch_x1, 0, glitch_x1 + 50, 1000, glitch_col_1, glitch_col_1, glitch_col_1, glitch_col_1, false);
 	draw_rectangle_color(0, glitch_y1, 2000, glitch_y1 + 10, glitch_col_2, glitch_col_2, glitch_col_2, glitch_col_2, false);
 	draw_rectangle_color(glitch_x2, 0, glitch_x2 + 200, 1000, glitch_col_3, glitch_col_3, glitch_col_3, glitch_col_3, false);
+	draw_text_transformed_color(glitch_text_x, glitch_text_y, "DIE", glitch_text_scale, glitch_text_scale, 0, glitch_col_4, glitch_col_4, glitch_col_4, glitch_col_4, 1);
 }

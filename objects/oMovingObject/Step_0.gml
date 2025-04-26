@@ -1,12 +1,14 @@
+//for figuring out velocity of moving obj later
+x_temp = x;
+y_temp = y;
+
 if instance_exists(oAct_1_UI) {
-	if oAct_1_UI.glitch_cutscene {
+	if oAct_1_UI.glitch_cutscene || oAct_1_UI.level_was_completed {
 		exit;	
 	}
 }
 
-//for figuring out velocity of moving obj later
-x_temp = x;
-y_temp = y;
+
 
 switch (move_type) {
 	//static

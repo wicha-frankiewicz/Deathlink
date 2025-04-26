@@ -18,7 +18,7 @@ level_text[0, 5] = "Just die";
 level_frames[0] = 600; //10 seconds
 level_frames[1] = 600; //10 seconds
 level_frames[2] = 1200; //20 sec
-level_frames[3] = 1200; //20 sec
+level_frames[3] = 2400; //40 sec
 level_frames[4] = 3000; //50 sec
 level_frames[5] = 2400; //40 sec
 
@@ -67,7 +67,12 @@ glitch_x1 = 0;
 glitch_x2 = 0;
 glitch_y1 = 0;
 
+glitch_text_x = 0;
+glitch_text_y = 0;
+glitch_text_scale = 1;
+
 random_timer_1 = irandom_range(5, 50);
 random_timer_2 = irandom_range(5, 50);
 random_timer_3 = irandom_range(5, 50);
+random_timer_4 = irandom_range(5, 15);
 

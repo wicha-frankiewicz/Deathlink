@@ -1,10 +1,19 @@
+get_menu_inputs();
+
+if escKeyPressed {
+	//open menu	
+}
+
+
+
+
 //when the player dies for the first time
 
 //show_debug_message(room_get_name(room));
 
 //workaround for some bug i cant fix
 if level_type == 1 && (room = rAct_1_room_2a || room == rAct_1_room_3a || room == rAct_1_room_4a || room == rAct_1_room_5a || room == rAct_1_room_6a) {
-	room_goto(rAct_1_room_1b);	
+	room_goto(rAct_1_dying_levels_init);	
 }
 
 ignore_death_timer--;
@@ -26,7 +35,7 @@ else if glitch_cutscene && glitch_cutscene_timer <= 0 {
 	level_type = 1;
 	level = 1;
 	act_1_died = false;
-	room_goto(rAct_1_room_1b);	
+	room_goto(rAct_1_dying_levels_init);	
 }
 
 

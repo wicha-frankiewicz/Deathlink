@@ -1,6 +1,4 @@
-
-
-depth = -100;
+depth = 10;
 
 get_player_inputs();
 

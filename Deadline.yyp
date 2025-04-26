@@ -80,6 +80,7 @@
     {"id":{"name":"fntSmall","path":"fonts/fntSmall/fntSmall.yy",},},
     {"id":{"name":"fntTitle","path":"fonts/fntTitle/fntTitle.yy",},},
     {"id":{"name":"oAcidPool","path":"objects/oAcidPool/oAcidPool.yy",},},
+    {"id":{"name":"oAct_1_dying_levels_init","path":"objects/oAct_1_dying_levels_init/oAct_1_dying_levels_init.yy",},},
     {"id":{"name":"oAct_1_UI","path":"objects/oAct_1_UI/oAct_1_UI.yy",},},
     {"id":{"name":"oAct_2_init","path":"objects/oAct_2_init/oAct_2_init.yy",},},
     {"id":{"name":"oAct_3_init","path":"objects/oAct_3_init/oAct_3_init.yy",},},
@@ -132,6 +133,7 @@
     {"id":{"name":"oWall_act2","path":"objects/oWall_act2/oWall_act2.yy",},},
     {"id":{"name":"oWall_act3","path":"objects/oWall_act3/oWall_act3.yy",},},
     {"id":{"name":"oWallCompleteLevel","path":"objects/oWallCompleteLevel/oWallCompleteLevel.yy",},},
+    {"id":{"name":"rAct_1_dying_levels_init","path":"rooms/rAct_1_dying_levels_init/rAct_1_dying_levels_init.yy",},},
     {"id":{"name":"rAct_1_room_1a","path":"rooms/rAct_1_room_1a/rAct_1_room_1a.yy",},},
     {"id":{"name":"rAct_1_room_1b","path":"rooms/rAct_1_room_1b/rAct_1_room_1b.yy",},},
     {"id":{"name":"rAct_1_room_2a","path":"rooms/rAct_1_room_2a/rAct_1_room_2a.yy",},},
@@ -288,6 +290,7 @@
     {"roomId":{"name":"rAct_3_police_room_1","path":"rooms/rAct_3_police_room_1/rAct_3_police_room_1.yy",},},
     {"roomId":{"name":"rAct_3_police_room_2","path":"rooms/rAct_3_police_room_2/rAct_3_police_room_2.yy",},},
     {"roomId":{"name":"rAct_2_init","path":"rooms/rAct_2_init/rAct_2_init.yy",},},
+    {"roomId":{"name":"rAct_1_dying_levels_init","path":"rooms/rAct_1_dying_levels_init/rAct_1_dying_levels_init.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

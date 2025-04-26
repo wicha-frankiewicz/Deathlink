@@ -1,4 +1,7 @@
 
+x_temp = x;
+y_temp = y;
+
 depth = 1;
 
 frame = 0;

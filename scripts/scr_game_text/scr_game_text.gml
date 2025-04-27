@@ -607,7 +607,7 @@ function scr_game_text(_text_id){
 			global.kills++;
 			global.npc_helicopter_killed = true;
 			global.npc_helicopter_propellor_found = false;
-			scr_text("You hear faint screaming coming from the east");
+			scr_text("You hear faint screaming coming from the west");
 			scr_text_colour(0, 100, c_red, c_red, c_red, c_red);
 			break;
 			
